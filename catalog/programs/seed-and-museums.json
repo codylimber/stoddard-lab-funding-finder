@@ -25,7 +25,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-12-07"
  },
  {
   "id": "sigma-xi-grants-in-aid",
@@ -142,10 +142,10 @@
   "c": "Research grant",
   "s": "open",
   "d": "2026-12-15",
-  "dt": "Same cycle as the student research grants (Dec 15, 2026)",
-  "a": "about $500 to $2,000 (aggregator)",
-  "e": "Students and other researchers based in developing nations. Relevant only to collaborators from those countries.",
-  "u": "https://www.animalbehaviorsociety.org/",
+  "dt": "Deadline Dec 15, 2026, 11:59 PM PST (same cycle as the student research grants)",
+  "a": "not stated on the ABS page",
+  "e": "Applicants must live in and do their research in a developing country (World Bank income groups other than high income). Open to ABS student members and more established researchers; research must be done within one year. Relevant only to collaborators from those countries.",
+  "u": "https://www.animalbehaviorsociety.org/web/awards-developing.php",
   "fields": [
    "behav",
    "eco"
@@ -157,8 +157,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "aggregator listing; the linked ABS page was not readable"
+  "checked": "2026-12-07",
+  "unv": "amount not stated on the ABS grant page"
  },
  {
   "id": "msca-postdoctoral-fellowships",
@@ -379,9 +379,9 @@
   "c": "Travel & small grant",
   "s": "open",
   "d": "2026-12-15",
-  "dt": "2027 cycle due Dec 15, 2026; the application link will be posted on the page",
-  "a": "not confirmed",
-  "e": "Graduate students and postdocs visiting Burke collections. Special weight to Pacific Northwest projects and to projects spanning more than one collection.",
+  "dt": "Applications due Dec 15, 2026; recipients notified by Jan 15, 2027",
+  "a": "Typically $500 to $2,000 for travel, housing (up to $150/day) and subsistence",
+  "e": "Graduate students and postdocs visiting Burke collections; not for researchers within daily commuting distance of the museum. Special weight to Pacific Northwest projects and to projects spanning more than one collection.",
   "u": "https://www.burkemuseum.org/collections-and-research/collections-study-grants",
   "fields": [
    "orni",
@@ -396,7 +396,6 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "amount not read"
+  "checked": "2026-12-07"
  }
 ]
