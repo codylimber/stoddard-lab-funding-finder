@@ -25,7 +25,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-12-09"
  },
  {
   "id": "sigma-xi-grants-in-aid",
@@ -142,10 +142,10 @@
   "c": "Research grant",
   "s": "open",
   "d": "2026-12-15",
-  "dt": "Same cycle as the student research grants (Dec 15, 2026)",
-  "a": "about $500 to $2,000 (aggregator)",
-  "e": "Students and other researchers based in developing nations. Relevant only to collaborators from those countries.",
-  "u": "https://www.animalbehaviorsociety.org/",
+  "dt": "Applications due Dec 15, 2026, at 11:59 PM PST.",
+  "a": "Specific award amount not stated on the program page",
+  "e": "Applicants must live and conduct research in a country that the World Bank classifies below high income. Open to ABS student members and established researchers. Research must be conducted within one year of receiving the grant.",
+  "u": "https://www.animalbehaviorsociety.org/web/awards-developing.php",
   "fields": [
    "behav",
    "eco"
@@ -157,8 +157,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "aggregator listing; the linked ABS page was not readable"
+  "checked": "2026-12-09",
+  "unv": "Confirm the award amount for this specific program."
  },
  {
   "id": "msca-postdoctoral-fellowships",
@@ -188,12 +188,12 @@
   "n": "AMNH Frank M. Chapman Memorial Fund: Research Grants",
   "f": "American Museum of Natural History",
   "c": "Research grant",
-  "s": "open",
-  "d": "2026-11-30",
-  "dt": "Submission deadline Nov 30, 2026; awards announced by Apr 2, 2027. One competition a year",
-  "a": "$1,000 to $3,500 (one aggregator says up to $2,000)",
-  "e": "For the evolutionary biology of birds, with specimen-based and expedition work favored. The seed list says graduate students only; no salary or stipend is funded. Birds go to Chapman, not the general Collection Study Grants.",
-  "u": "https://www.amnh.org/our-research/vertebrate-zoology/ornithology/grants",
+  "s": "watch",
+  "d": null,
+  "dt": "The last submission deadline was Nov 30, 2026. Awards will be announced by Apr 2, 2027. The next deadline has not been posted.",
+  "a": "Typically $1,000 to $3,500",
+  "e": "Graduate students researching the evolutionary biology of birds, especially specimen-based or expeditionary work. Salaries and stipends are ineligible.",
+  "u": "https://www.amnh.org/research/vertebrate-zoology/ornithology/grants",
   "fields": [
    "orni",
    "eco",
@@ -208,8 +208,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "dates match two search results, but the AMNH page blocks my fetch: confirm amount and eligibility"
+  "checked": "2026-12-09"
  },
  {
   "id": "amnh-chapman-postdoc-fellowship",
@@ -379,9 +378,9 @@
   "c": "Travel & small grant",
   "s": "open",
   "d": "2026-12-15",
-  "dt": "2027 cycle due Dec 15, 2026; the application link will be posted on the page",
-  "a": "not confirmed",
-  "e": "Graduate students and postdocs visiting Burke collections. Special weight to Pacific Northwest projects and to projects spanning more than one collection.",
+  "dt": "Applications due Dec 15, 2026. Recipients notified by Jan 15, 2027.",
+  "a": "Typically $500 to $2,000 for travel, housing up to $150/day, and subsistence",
+  "e": "Graduate students and postdocs visiting Burke collections who live outside daily commuting distance. Special consideration for Pacific Northwest projects and interdisciplinary work spanning collections.",
   "u": "https://www.burkemuseum.org/collections-and-research/collections-study-grants",
   "fields": [
    "orni",
@@ -396,7 +395,6 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "amount not read"
+  "checked": "2026-12-09"
  }
 ]

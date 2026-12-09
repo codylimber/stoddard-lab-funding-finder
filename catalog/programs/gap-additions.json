@@ -6,9 +6,9 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Annual competition, usually due about Sep 9. The fall 2025 round was paused; the Lab expected to resume in fall 2026, so check whether the 2026 round ran",
-  "a": "not confirmed",
-  "e": "Up to 24 months (two one-year appointments). The project must be closely tied to the Cornell Lab of Ornithology and the fellow is based mainly at the Lab.",
+  "dt": "The fall 2026 competition resumed after the 2025 pause. The program lists Sep 9 as its annual deadline. A separate 2027 deadline has not been posted.",
+  "a": "Competitive salary, benefits and research support for up to 36 months. Dollar amount not on the program overview.",
+  "e": "Early-career researchers proposing an independent project tied to the Cornell Lab of Ornithology's mission. Final-year PhD students may apply and must finish before the appointment starts.",
   "u": "https://www.birds.cornell.edu/home/rose-postdoctoral-fellowship-annual-competition/",
   "fields": [
    "orni",
@@ -23,8 +23,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "2026-27 round and dates not confirmed; the program was paused in 2025"
+  "checked": "2026-12-09"
  },
  {
   "id": "bwf-career-awards-scientific-interface",
@@ -33,9 +32,9 @@
   "c": "Career award",
   "s": "watch",
   "d": null,
-  "dt": "2027 cycle: letter of intent was due Aug 14, 2026; invited full proposals due Jan 11, 2027 (invitation only). Next cycle's letter of intent is expected around Aug 2027",
+  "dt": "For the 2027 cycle, letters of intent were due Aug 14, 2026. Invited full applications are due Jan 11, 2027, at 3 PM Eastern. The next letter-of-intent deadline has not been posted.",
   "a": "$560,000 over five years",
-  "e": "Bridges advanced postdoctoral training and the first three years as faculty; for researchers moving from the physical or computational sciences into biology, which fits structural-color work. One listing gives 12 to 60 months of postdoctoral experience; the RFP controls.",
+  "e": "Postdocs crossing from physical, mathematical, computational or engineering sciences into biology. Applicants need 12 to 60 months of postdoctoral research and a first-author publication. US and Canadian citizens or permanent residents qualify, as do temporary residents with suitable visas. Exceptions apply to some biological PhDs. Applicants who hold or have accepted a tenure-track job are ineligible.",
   "u": "https://www.bwfund.org/grants/interfaces-in-science/career-awards-at-the-scientific-interface/",
   "fields": [
    "color",
@@ -49,8 +48,7 @@
   "us": false,
   "nom": true,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "eligibility rules and next-cycle dates not read from the RFP"
+  "checked": "2026-12-09"
  },
  {
   "id": "humboldt-research-fellowship",
@@ -59,10 +57,10 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Sources conflict: calls on Mar 15 and Jul 15, 2026 or a Nov 15, 2026 call. Confirm on the foundation's page",
-  "a": "About EUR 3,000 to 3,600 a month plus benefits (sources differ)",
-  "e": "Postdocs of any nationality hosting at a German institution (for example the Max Planck institutes in Seewiesen or Konstanz). Choose a host and approach them first.",
-  "u": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship-for-postdocs",
+  "dt": "The latest dated call opened Nov 15, 2026, for the July 2027 selection meeting. Calls close when they reach capacity. Check the application portal for availability.",
+  "a": "€3,000 per month for 6 to 24 months, plus benefits",
+  "e": "Postdocs within four years of the doctorate, or finishing before selection, with peer-reviewed publications and a German host. German nationals may qualify under exceptions for applicants based abroad. Normally at most 90 days in Germany during the 18 months before submission.",
+  "u": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
   "fields": [
    "all"
   ],
@@ -72,19 +70,18 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "dates and stipend conflict across secondary sources; the URL was not read"
+  "checked": "2026-12-09"
  },
  {
   "id": "newton-international-fellowships",
   "n": "Newton International Fellowships",
   "f": "The Royal Society and British Academy",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "d": null,
-  "dt": "One guide lists Mar 11, 2027; an Oxford listing says March 2027 to be confirmed",
-  "a": "Up to GBP 280,000 over 2 years (one source)",
-  "e": "For early-career researchers from outside the UK to work at a UK institution (for example Bristol, Exeter or Cambridge for animal color and vision).",
+  "s": "open",
+  "d": "2027-03-10",
+  "dt": "The 2027 round opens Jan 13, 2027, and closes Mar 10, 2027. Decisions by Aug 31, 2027.",
+  "a": "Up to £280,000 over 2 years",
+  "e": "Early-career researchers based outside the UK who do not hold UK citizenship and plan to conduct research with an eligible UK host.",
   "u": "https://royalsociety.org/grants/newton-international/",
   "fields": [
    "all"
@@ -95,8 +92,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "dates and amount from secondary sources; the URL was not read"
+  "checked": "2026-12-09"
  },
  {
   "id": "schmidt-science-fellows",
@@ -105,9 +101,9 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "The 2027 cycle closed: institutional nominations due May 15, 2026 and full applications Jul 13, 2026; cohort chosen Mar 2027",
-  "a": "$110,000 a year stipend (aggregator)",
-  "e": "Nomination through a partner institution (Princeton is a likely partner: ask the Dean for Research). For PhD scientists moving into a different field, which suits a physics-meets-biology project.",
+  "dt": "The 2027 cycle closed. Nominations were due May 15, 2026, and full applications Jul 13, 2026. Selection is in March 2027. The next cycle has not been posted.",
+  "a": "$110,000 per year for a 12- to 24-month research placement",
+  "e": "PhD scientists moving into a different field. Candidates need a nomination from their PhD-awarding partner institution. Princeton is a 2027 nominating partner through Graduate School Academic Affairs.",
   "u": "https://schmidtsciencefellows.org/selection/how-to-apply/",
   "fields": [
    "all",
@@ -120,20 +116,19 @@
   "us": false,
   "nom": true,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "amount from an aggregator; confirm whether Princeton nominates"
+  "checked": "2026-12-09"
  },
  {
   "id": "nsf-physics-of-living-systems",
   "n": "NSF Physics of Living Systems (PoLS)",
   "f": "National Science Foundation (MPS Physics)",
   "c": "Research grant",
-  "s": "watch",
+  "s": "rolling",
   "d": null,
-  "dt": "Now part of the consolidated MPS Physics solicitation NSF 26-523; target dates sit on the program page, not the solicitation",
-  "a": "not confirmed",
+  "dt": "Proposals accepted anytime under MPS Physics solicitation NSF 26-523.",
+  "a": "The solicitation does not specify a separate award amount for Physics of Living Systems.",
   "e": "Physics-led research on living systems, including optics and mechanics of biological structures. Email the program officers before submitting.",
-  "u": "https://www.nsf.gov/funding/opportunities/pols-physics-living-systems/6673",
+  "u": "https://www.nsf.gov/funding/opportunities/pols-physics-living-systems",
   "fields": [
    "color",
    "optics",
@@ -146,8 +141,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "no target date confirmed for 2026-27"
+  "checked": "2026-12-09"
  },
  {
   "id": "afosr-bio-inspired-research-baa",
@@ -156,10 +150,10 @@
   "c": "Research grant",
   "s": "rolling",
   "d": null,
-  "dt": "Open broad agency announcement FA9550-26-S-0001; applicants usually start with a short white paper",
+  "dt": "Broad agency announcement FA955026S0001 is open until superseded.",
   "a": "varies",
   "e": "Programs include bio-inspired sensing, optoelectronics and photonics, and biomimetic materials. PI-initiated; contact a program officer first. Defense funding has its own terms (citizenship and reporting rules).",
-  "u": "https://www.grants.gov/",
+  "u": "https://simpler.grants.gov/es/opportunity/de479d2e-aad1-466a-acc3-d5d11cf7918d",
   "fields": [
    "color",
    "optics",
@@ -171,8 +165,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "read from search results only; no direct funder page opened"
+  "checked": "2026-12-09",
+  "unv": "Consult the current announcement for topic-specific eligibility and award terms."
  },
  {
   "id": "princeton-honorific-fellowships",
@@ -206,12 +200,12 @@
   "n": "APS Lewis and Clark Fund for Exploration and Field Research",
   "f": "American Philosophical Society",
   "c": "Research grant",
-  "s": "open",
-  "d": "2026-11-16",
-  "dt": "Applications due Nov 16, 2026 and letters of support Nov 13, 2026; notification in April 2027",
-  "a": "Up to about $5,400 per award (third-party listing)",
-  "e": "Field research and exploration, with doctoral students the main applicants (two letters, one from the advisor). Projects start May 2027 or later. Reapplication allowed after two years; preference to first-time applicants.",
-  "u": "https://www.amphilsoc.org/grants/research",
+  "s": "watch",
+  "d": null,
+  "dt": "Applications were due Nov 16, 2026. Notifications are in April 2027. The next deadline has not been posted.",
+  "a": "Several hundred dollars to about $5,400, depending on travel costs",
+  "e": "Doctoral students conducting field research. US citizens and residents may work anywhere. Other applicants must be based at a US institution or plan to conduct the work in the US. Two references are required, including the academic advisor. Prior recipients may reapply after two years.",
+  "u": "https://www.amphilsoc.org/grants/lewis-and-clark-fund-exploration-and-field-research",
   "fields": [
    "eco",
    "field",
@@ -224,8 +218,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "postdoc eligibility and the amount are from secondary listings"
+  "checked": "2026-12-09"
  },
  {
   "id": "rufford-small-grants",
