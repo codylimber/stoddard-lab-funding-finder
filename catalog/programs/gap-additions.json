@@ -34,7 +34,7 @@
   "d": null,
   "dt": "For the 2027 cycle, letters of intent were due Aug 14, 2026. Invited full applications are due Jan 11, 2027, at 3 PM Eastern. The next letter-of-intent deadline has not been posted.",
   "a": "$560,000 over five years",
-  "e": "Postdocs crossing from physical, mathematical, computational or engineering sciences into biology. Applicants need 12 to 60 months of postdoctoral research and a first-author publication. US and Canadian citizens or permanent residents qualify, as do temporary residents with suitable visas. Exceptions apply to some biological PhDs. Applicants who hold or have accepted a tenure-track job are ineligible.",
+  "e": "Postdocs crossing from physical, mathematical, computational or engineering sciences into biology. Applicants need 12 to 60 months of postdoctoral research and a first-author publication. US and Canadian citizens or permanent residents qualify, as do temporary residents with suitable visas. Applicants with a biological PhD need advance approval from the funder's program officer. Applicants who hold or have accepted a tenure-track job are ineligible.",
   "u": "https://www.bwfund.org/grants/interfaces-in-science/career-awards-at-the-scientific-interface/",
   "fields": [
    "color",
@@ -81,7 +81,7 @@
   "d": "2027-03-10",
   "dt": "The 2027 round opens Jan 13, 2027, and closes Mar 10, 2027. Decisions by Aug 31, 2027.",
   "a": "Up to £280,000 over 2 years",
-  "e": "Early-career researchers based outside the UK who do not hold UK citizenship and plan to conduct research with an eligible UK host.",
+  "e": "Early-career researchers based outside the UK who do not hold UK citizenship. Applicants must hold a PhD or have successfully defended by the closing date and have no more than five years of active full-time postdoctoral experience, excluding career breaks. Applications require a UK academic sponsor, who may support one application per round. Covers natural sciences, engineering and mathematics.",
   "u": "https://royalsociety.org/grants/newton-international/",
   "fields": [
    "all"
@@ -202,9 +202,9 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "Applications were due Nov 16, 2026. Notifications are in April 2027. The next deadline has not been posted.",
+  "dt": "The 2026 deadline for both applications and letters was extended to Nov 17, 2026. Notifications are in April 2027 for work starting in May 2027 or later. The next deadline has not been posted.",
   "a": "Several hundred dollars to about $5,400, depending on travel costs",
-  "e": "Doctoral students conducting field research. US citizens and residents may work anywhere. Other applicants must be based at a US institution or plan to conduct the work in the US. Two references are required, including the academic advisor. Prior recipients may reapply after two years.",
+  "e": "Doctoral students conducting field research, preferably dissertation-directed. US citizens and residents may work anywhere. Other applicants must be based at a US institution or plan to conduct the work in the US. Two references are required, including the academic advisor. Prior recipients may reapply after two years. First-time applicants have preference. Archival or museum-based projects are normally excluded.",
   "u": "https://www.amphilsoc.org/grants/lewis-and-clark-fund-exploration-and-field-research",
   "fields": [
    "eco",
@@ -227,9 +227,9 @@
   "c": "Research grant",
   "s": "rolling",
   "d": null,
-  "dt": "Rolling per most sources; some aggregators give Oct 31 or Dec 31, 2026",
+  "dt": "Applications are accepted year-round. Unsuccessful applicants may reapply after 12 months.",
   "a": "First grant up to GBP 7,000; second up to GBP 8,000; Booster up to GBP 12,000; Completion up to GBP 18,000",
-  "e": "Aimed at early-career conservationists working in eligible developing-economy countries on threatened species or habitats. Check country rules before investing time.",
+  "e": "Early-career conservationists working on threatened species or habitats in an eligible country. The fund prioritizes current MSc or PhD students and recent graduates. Other early-career conservationists may qualify. Undergraduates are ineligible.",
   "u": "https://apply.ruffordsmallgrants.org/",
   "fields": [
    "cons",
@@ -244,8 +244,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "eligibility by country and any deadline not confirmed"
+  "checked": "2026-12-07",
+  "unv": "Confirm the per-stage award amounts. Consult the funder's country eligibility list."
  },
  {
   "id": "idea-wild-equipment-grants",

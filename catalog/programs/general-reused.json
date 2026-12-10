@@ -54,7 +54,7 @@
   "d": "2027-07-28",
   "dt": "Full proposals due Jul 28, 2027, at 5 PM submitter local time. The annual deadline is the fourth Wednesday in July.",
   "a": "BIO minimum $500,000 over 5 years",
-  "e": "Untenured assistant professors (or equivalent) at US institutions who integrate research and education. Eligibility is judged at the deadline. CAREER proposals in biology can go to BIO Core topics but follow the CAREER solicitation (NSF 22-586).",
+  "e": "Untenured assistant professors or equivalents at eligible US organizations with at least a 50% tenure-track or equivalent appointment. Integrate research and education. No prior CAREER award or co-PIs. At most three CAREER competitions. Biology proposals may cover BIO Core topics under solicitation NSF 22-586.",
   "u": "https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program",
   "fields": [
    "eco",
@@ -129,7 +129,7 @@
   "c": "Postdoc fellowship",
   "s": "open",
   "d": "2026-12-15",
-  "dt": "Application opened Nov 3, 2026; due Dec 15, 2026, 5 PM ET",
+  "dt": "Application opened Nov 3, 2026; due Dec 15, 2026, 5 PM ET. The competition runs every other year; from the 2028 competition it is combined with the Freeman Hrabowski Scholars program.",
   "a": "Postdoc salary plus yearly expense funds for up to 2 years; faculty-phase support as Freeman Hrabowski Scholars (dollar amount not listed on page)",
   "e": "PhD/MD with no more than 7 years of postdoctoral experience as of Dec 15, 2026, in basic biological or biomedical science at an HHMI-eligible institution. Must plan to start a tenure-track job by May 1, 2030. Must be authorized to work in the US (no citizenship requirement).",
   "u": "https://www.hhmi.org/hgf-mpd",
@@ -141,7 +141,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -151,9 +151,9 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "The 2026-2027 cycle closed Oct 1, 2026. References were due Nov 1, 2026. The next deadline has not been posted.",
+  "dt": "The 2026-2027 cycle closed Oct 1, 2026. References were due Nov 1, 2026. The usual application window is Aug 15 through Oct 1. The next cycle's dates have not been posted.",
   "a": "$255,000 over 3 years ($79,000 salary or stipend and $6,000 research allowance per year)",
-  "e": "Within 5 years of the qualifying PhD, MD or DVM as of the deadline. Non-US citizens must work in a US lab. For 2026-2027, applicants in an HHMI investigator's lab were ineligible. The postdoc lab must differ from the graduate lab.",
+  "e": "Within 5 years of the qualifying PhD, MD or DVM as of the deadline. Applicants may apply before defending and must hold the degree by award activation. Non-US citizens must work in a US lab. For 2026-2027, applicants in an HHMI investigator's lab were ineligible. The postdoc lab must differ from the graduate lab.",
   "u": "https://lsrf.org/apply/",
   "fields": [
    "all"
@@ -176,7 +176,7 @@
   "d": "2027-01-22",
   "dt": "Applications accepted all year; next cut-off Jan 22, 2027, 14:00 CET",
   "a": "Salary/stipend, relocation allowance and child support for up to 2 years",
-  "e": "PhD within 2 years of application and at least one first-author paper or refereed preprint. International mobility required. Host labs may support one candidate per round. Reapplications end for submissions after Jan 22, 2027, at 14:00 CET.",
+  "e": "PhD within 2 years of application and at least one first-author paper or refereed preprint. Applicants must move countries and meet EMBO's host-country mobility rules. Host labs may support one candidate per round. Reapplications end for submissions after Jan 22, 2027, at 14:00 CET.",
   "u": "https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/",
   "fields": [
    "all"
@@ -197,8 +197,8 @@
   "c": "Postdoc fellowship",
   "s": "open",
   "d": "2027-05-11",
-  "dt": "2028 award cycle: portal opens Mar 10, 2027. Initiate the letter of intent by May 4 and submit by May 11, 2027, both at 9 AM US Eastern time.",
-  "a": "3-year fellowship (amount not confirmed)",
+  "dt": "2028 award cycle: portal opens Mar 10, 2027. Initiate the letter of intent by May 4 and submit by May 11, 2027, both at 9 AM US Eastern time. Invited full proposals are due Sep 21, 2027, at 9 AM US Eastern time.",
+  "a": "3 years, nonrenewable. Living and research/travel allowances vary by host country.",
   "e": "Early-career scientists with a PhD on a biological topic who propose research in a new area of life science and move to a new country.",
   "u": "https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships",
   "fields": [
@@ -220,8 +220,8 @@
   "c": "Postdoc fellowship",
   "s": "open",
   "d": "2027-05-11",
-  "dt": "2028 award cycle: portal opens Mar 10, 2027. Initiate the letter of intent by May 4 and submit by May 11, 2027, both at 9 AM US Eastern time.",
-  "a": "3-year fellowship (amount not confirmed)",
+  "dt": "2028 award cycle: portal opens Mar 10, 2027. Initiate the letter of intent by May 4 and submit by May 11, 2027, both at 9 AM US Eastern time. Invited full proposals are due Sep 21, 2027, at 9 AM US Eastern time.",
+  "a": "3 years, nonrenewable. Living and research/travel allowances vary by host country.",
   "e": "Early-career scientists with a PhD in a non-biological discipline and little or no life sciences experience. Applicants move to a new country.",
   "u": "https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships",
   "fields": [
@@ -266,7 +266,7 @@
   "c": "Career award",
   "s": "open",
   "d": "2027-02-12",
-  "dt": "New applications due Feb 12, 2027. Resubmissions due Mar 12, 2027. PA-24-194 now expires Nov 13, 2027.",
+  "dt": "New applications due Feb 12, Jun 12 and Oct 12, 2027. Resubmissions due Mar 12, Jul 12 and Nov 12, 2027. NIH notice NOT-OD-27-008 extended PA-24-194 through Nov 13, 2027.",
   "a": "K99 up to 2 years mentored; R00 up to 3 years at up to $249,000 total costs/yr",
   "e": "Postdocs with no more than 4 years of postdoctoral experience at the due date; no citizenship requirement. NCI left the parent K99 in 2025 and runs its own version. NIH gave temporary eligibility extensions after the 2025 funding lapse (NOT-OD-26-021).",
   "u": "https://grants.nih.gov/grants/guide/pa-files/PA-24-194.html",
@@ -289,7 +289,7 @@
   "c": "Graduate fellowship",
   "s": "watch",
   "d": null,
-  "dt": "2027 competition closed Oct 27, 2026; next call expected to open around Sep 2027",
+  "dt": "2027 competition closed Oct 27, 2026; the next competition opens Sep 1, 2027",
   "a": "Up to $65,000/yr for up to 3 years ($50K stipend, $5K discretionary, $10K institutional allowance)",
   "e": "Student and PhD adviser apply together; student must be in year 2 or 3 of a biological/biomedical PhD (MD-PhD eligible). The adviser completes a year-long HHMI mentoring course. International students who can be funded by their institution are eligible; the 2027 guide lists no institutional nomination step.",
   "u": "https://www.hhmi.org/programs/gilliam-fellows",
@@ -301,7 +301,7 @@
   ],
   "us": false,
   "nom": false,
-  "checked": "2026-11-05",
+  "checked": "2026-12-07",
   "added": "2026-11-05"
  },
  {
@@ -357,7 +357,7 @@
   "c": "Career award",
   "s": "watch",
   "d": null,
-  "dt": "The 2026 fellows were announced Oct 15, 2026. A dated 2027 cycle has not been posted.",
+  "dt": "The 2026 fellows were announced Oct 15, 2026. The undated annual timeline lists invitations Jan 31, nominations Mar 15 and applications Apr 20. A dated 2027 cycle has not been posted.",
   "a": "$875,000 over 5 years",
   "e": "Faculty in the first three years of their careers in natural/physical sciences (including biology) or engineering; clinical research is not funded. Presidents of 50 invited universities may nominate up to two candidates each.",
   "u": "https://www.packard.org/approach/fellowships-for-science-engineering/",
@@ -382,7 +382,7 @@
   "d": null,
   "dt": "Nominations for the 2027 fellowships closed Sep 15, 2026. The next nomination deadline has not been posted.",
   "a": "$75,000 over 2 years",
-  "e": "Untenured tenure-track faculty with a regular teaching obligation at a US or Canadian degree-granting institution. PhD or equivalent in an eligible field, including neuroscience. A department head or other senior researcher must nominate the candidate. Up to three nominees per department per field.",
+  "e": "Untenured tenure-track faculty with a regular teaching obligation at a US or Canadian degree-granting institution. PhD or equivalent in chemistry, computer science, Earth system science, economics, mathematics, neuroscience, physics or a related field. A department head or other senior researcher must nominate the candidate. Up to three nominees per department per field.",
   "u": "https://sloan.org/fellowships",
   "fields": [
    "all"
