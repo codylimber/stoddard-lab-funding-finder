@@ -4,11 +4,11 @@
   "n": "AOS Kessel Fellowships",
   "f": "American Ornithological Society",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "d": null,
-  "dt": "Application currently closed; the 2026 cycle is complete. Next deadline not posted on the page",
-  "a": "$15,000 each for ornithological research; one $30,000 award for Arctic research",
-  "e": "Early-career researchers: PhD within ten years of the application, or postdocs and PhD students expecting a doctorate. AOS membership is required for citizens of listed countries, including the US and UK.",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "2027 cycle open since Dec 1, 2026; closes Jan 31, 2027, 11:59 PM ET",
+  "a": "$15,000 each for ornithological research; up to two $30,000 grants for Arctic research",
+  "e": "Early-career researchers: PhD within ten years of submission, or PhD students who will hold the doctorate in May 2027. Tenure-track faculty at PhD-granting institutions are not eligible. AOS membership is required for citizens of listed countries, including the US and UK. Apply for only one AOS research grant a year.",
   "u": "https://americanornithology.org/awards-grants/research-grants/kessel-fellowships/",
   "fields": [
    "orni",
@@ -25,19 +25,18 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "next deadline date not found on the page"
+  "checked": "2026-12-15"
  },
  {
   "id": "aos-student-postdoc-research-grants",
   "n": "AOS Student and Postdoctoral Research Grants",
   "f": "American Ornithological Society",
   "c": "Research grant",
-  "s": "watch",
-  "d": null,
-  "dt": "Application period closed; applicants hear by May 1. Exact deadline not found on the page",
-  "a": "Up to $4,000",
-  "e": "AOS member who is an undergraduate, master's or doctoral student, or a postdoc without access to funds from major granting agencies. One grant per year and two per lifetime. Single PDF of 8 pages or fewer through the AOS Member Portal. Named funds include Bleitz, Carnes, Ficken, Grinnell, Hesse, Mewaldt-King, Nice, Van Tyne and Wetmore.",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "Opened Dec 1, 2026; due Jan 31, 2027, 11:59 PM ET. Applicants hear by mid-May",
+  "a": "Students up to $4,000; postdocs up to $6,000",
+  "e": "AOS member (active for 2027) who is a full-time or recently graduated undergraduate, master's or doctoral student, or a postdoc without access to funds from major granting agencies. One grant per year and two per lifetime. Single PDF of 8 pages or fewer through the AOS Member Portal. Named funds include Bleitz, Carnes, Ficken, Grinnell, Hesse, Mewaldt-King, Nice, Van Tyne and Wetmore.",
   "u": "https://americanornithology.org/awards-grants/research-grants/student-research-grants/",
   "fields": [
    "orni",
@@ -55,8 +54,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "exact deadline not found on the page"
+  "checked": "2026-12-15"
  },
  {
   "id": "bou-small-research-grants",
@@ -68,7 +66,7 @@
   "dt": "Closed Oct 30, 2026 (for 2027 awards). The next round has not been posted",
   "a": "Up to £2,000",
   "e": "Open to BOU members only, except applicants who live and work in a low- or middle-income country. Any aspect of ornithology.",
-  "u": "https://www.bou.org.uk/grants-and-bursaries/small-research-grants/",
+  "u": "https://bou.org.uk/funding/small-research-grants/",
   "fields": [
    "orni",
    "eco",
@@ -85,7 +83,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "unv": "next round not posted"
  },
  {
@@ -112,7 +110,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "unv": "2027 deadline not posted"
  },
  {
@@ -139,7 +137,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "unv": "2027 deadline not posted"
  },
  {
@@ -191,7 +189,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "unv": "2027 dates not posted"
  },
  {
@@ -201,24 +199,23 @@
   "c": "Training & travel",
   "s": "watch",
   "d": null,
-  "dt": "Rolling in earlier years; current rounds not confirmed",
-  "a": "Historically up to £300",
-  "e": "Ecologists attending training or conferences; the host organization was expected to add support.",
-  "u": "https://www.britishecologicalsociety.org/funding/training-travel-grants/",
+  "dt": "The page says round 1 opens Jan 12 and closes Jan 26, for events from late January to late May. It does not give the year",
+  "a": "Up to £500 for in-person events; up to £250 for virtual ones",
+  "e": "Students registered on a postgraduate research degree (PhD, DPhil or MPhil) attending specialist field training, workshops or conferences to present their work. Postdocs are not eligible. Eligible applications are chosen by lottery, and the grant is paid after the event.",
+  "u": "https://www.britishecologicalsociety.org/content/training-and-travel-grants/",
   "fields": [
    "eco",
    "evo",
    "behav"
   ],
   "stages": [
-   "gr",
-   "pd"
+   "gr"
   ],
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "the BES site blocked automated checks: confirm everything on the page"
+  "checked": "2026-12-15",
+  "unv": "the page gives the Jan 12 to 26 round without a year: confirm it is 2027"
  },
  {
   "id": "explorers-club-rolex-grant",
@@ -227,7 +224,7 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "Posted deadline Sept 14, 2026 has passed; the FAQ says deadlines are usually Oct/Nov, so check for the 2027-28 cycle",
+  "dt": "Closed. The deadline for the 2027 field season was Sept 14, 2026, 6:00 PM ET. The next deadline has not been posted",
   "a": "$10,000",
   "e": "Young explorers (the FAQ says under 35) doing fieldwork on a novel scientific, environmental or historic question; two letters of support. Excludes work in China or by Chinese citizens. Other Explorers Club grants (Stephenson, Fjallraven, Exploration Fund, Rising Explorer) were listed as closed or rolling.",
   "u": "https://www.explorers.org/grants/rolex-explorers-club-grant/",
@@ -245,8 +242,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "the page shows conflicting deadline dates"
+  "checked": "2026-12-15",
+  "unv": "age limit (under 35) comes from the Explorers Club FAQ, which was not re-read"
  },
  {
   "id": "esa-forrest-shreve-fund",
@@ -255,22 +252,22 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "Autumn deadline in past years (October); current date not confirmed",
+  "dt": "The deadline for the 2027 ESA awards cycle was Dec 3, 2026. The next deadline has not been posted",
   "a": "$1,000 to $2,000",
-  "e": "ESA member graduate students doing ecological research in North American hot deserts.",
-  "u": "https://www.esa.org/about/awards",
+  "e": "Graduate and undergraduate students enrolled in a degree program who are ESA members, doing ecological research in the Sonoran, Mojave, Chihuahuan or Vizcaino deserts. Students can nominate themselves. One-page proposal, CV, short budget and a reference letter.",
+  "u": "https://esa.org/about/awards/",
   "fields": [
    "eco",
    "field"
   ],
   "stages": [
+   "ug",
    "gr"
   ],
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "from search results and aggregators only: confirm on esa.org"
+  "checked": "2026-12-15"
  },
  {
   "id": "sicb-giar",
@@ -279,10 +276,10 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "Deadline not confirmed",
-  "a": "not confirmed",
-  "e": "Graduate students in integrative and comparative biology; SICB membership expected.",
-  "u": "https://sicb.org/",
+  "dt": "The page gives an Oct 23 deadline without a year; that date has passed for 2026. The next deadline has not been posted",
+  "a": "Up to $2,000; typically 25 to 35 awards a year",
+  "e": "Graduate students enrolled in a degree program who are active SICB members. Previous winners of a GIAR or FGST award are not eligible, and you may apply to only one of the two. Does not cover major research travel (FGST does), stipends or publication costs.",
+  "u": "https://sicb.org/grants-in-aid-of-research-program-giar/",
   "fields": [
    "eco",
    "evo",
@@ -297,32 +294,32 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "grant page not located: confirm everything"
+  "checked": "2026-12-15",
+  "unv": "the Oct 23 deadline is posted without a year"
  },
  {
   "id": "ssb-mini-arts",
   "n": "Society of Systematic Biologists Mini-ARTS Awards",
   "f": "Society of Systematic Biologists",
   "c": "Research grant",
-  "s": "rolling",
+  "s": "watch",
   "d": null,
-  "dt": "Rolling per an aggregator listing; confirm",
-  "a": "Roughly $1,000 to $4,000 (aggregator)",
-  "e": "Small awards for taxonomic and systematics research.",
-  "u": "https://www.systbio.org/",
+  "dt": "The 2026 deadline was Mar 20, 2026. The 2027 deadline has not been posted",
+  "a": "$1,000 to $4,000",
+  "e": "SSB members (students, postdocs and faculty) from any country, for revisionary taxonomy and systematics, including time with a taxonomic expert. Needs a letter from the expert, and one from the adviser for students and postdocs. No overhead.",
+  "u": "https://www.systbio.org/mini-arts-awards.html",
   "fields": [
    "evo"
   ],
   "stages": [
    "gr",
-   "pd"
+   "pd",
+   "tt"
   ],
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "aggregator listing only: confirm on systbio.org"
+  "checked": "2026-12-15"
  },
  {
   "id": "simons-graduate-fellowships-ecology-evolution",
@@ -331,22 +328,22 @@
   "c": "Graduate fellowship",
   "s": "watch",
   "d": null,
-  "dt": "2027 call: letter of intent was due Jun 30, 2026; next call expected mid-2027",
-  "a": "not confirmed",
-  "e": "PhD students in ecology and evolution (see the request for applications for the current eligibility rules).",
-  "u": "https://www.simonsfoundation.org/grant/simons-graduate-fellowships-in-ecology-and-evolution/",
+  "dt": "2027 call under review: the letter of intent was due Jun 30, 2026. The next call has not been posted",
+  "a": "$265,800 total for three years of support, including a $50,000 yearly stipend",
+  "e": "People entering or applying to US PhD programs in biology, not students already enrolled. For the 2027 call, enrollment had to begin between summer 2026 and Oct 1, 2027. A master's degree is allowed. No citizenship requirement.",
+  "u": "https://www.simonsfoundation.org/life-sciences/simons-graduate-fellowships-in-ecology-and-evolution/",
   "fields": [
    "eco",
    "evo"
   ],
   "stages": [
+   "ug",
    "gr"
   ],
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "amount and eligibility not read from the RFA"
+  "checked": "2026-12-15"
  },
  {
   "id": "smithsonian-tupper-postdoc",
@@ -355,9 +352,9 @@
   "c": "Postdoc fellowship",
   "s": "open",
   "d": "2027-06-15",
-  "dt": "Due Jun 15, 2027; notification by Aug 30, 2027",
-  "a": "not confirmed",
-  "e": "Encourages applicants in ecology, evolutionary biology, conservation biology and related fields; work based at STRI in Panama.",
+  "dt": "Due Jun 15, 2027; notification by Aug 30, 2027; appointments begin after May 1, 2028",
+  "a": "$57,000 a year, rising $1,000 in each of years 2 and 3, plus up to $16,000 a year for research",
+  "e": "PhD completed before the fellowship begins. Fields include ecology, evolutionary biology, sensory ecology, animal behavior and neurobiology. Three years based at STRI in Panama, with a STRI staff host and two co-advisors.",
   "u": "https://fellowships.si.edu/opportunity/3-year-tupper-postdoctoral-fellowship",
   "fields": [
    "eco",
@@ -372,7 +369,6 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "amount and full eligibility not read from the page"
+  "checked": "2026-12-15"
  }
 ]
