@@ -181,9 +181,9 @@
   "c": "Graduate fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Not confirmed",
-  "a": "not confirmed",
-  "e": "Princeton's named graduate honors, including the Porter Ogden Jacobus Fellowship (top graduate honor) and the Charlotte Elizabeth Procter Fellowship. Terms, eligibility and how students are chosen were not read.",
+  "dt": "Departments and programs nominate students each spring",
+  "a": "Full tuition and a premium stipend",
+  "e": "Continuing and DCE PhD students in all divisions, by department nomination. The Jacobus goes to one student per division in the final year of study; the Dodds and Procter recognize distinguished research across fields.",
   "u": "https://gradschool.princeton.edu/honorific-fellowships",
   "fields": [
    "all"
@@ -192,10 +192,9 @@
    "gr"
   ],
   "us": false,
-  "nom": false,
+  "nom": true,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "listed on the Graduate School page; details not read",
+  "checked": "2026-12-15",
   "pu": {
    "t": "Ask the EEB graduate office whether the department nominates",
    "u": "https://gradschool.princeton.edu/honorific-fellowships"
@@ -261,9 +260,9 @@
   "c": "Research grant",
   "s": "rolling",
   "d": null,
-  "dt": "Rolling per secondary listings",
-  "a": "Equipment up to $1,500 including shipping",
-  "e": "Individuals (not organizations) apply for field equipment; conservation impact and need weigh most; shipping takes weeks to two months.",
+  "dt": "Applications accepted on a rolling basis. Decisions take four to six months, then shipping takes several weeks to two months",
+  "a": "Equipment costing less than $1,500 in total",
+  "e": "Individuals (not organizations) doing practical biodiversity conservation; pure science is not funded. All countries may apply, but projects in countries with fewer resources come first. Up to two applications a year. Students need an advisor letter.",
   "u": "https://ideawild.org/application-guidelines/",
   "fields": [
    "field",
@@ -277,20 +276,19 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "from aggregator listings; the guidelines page was not opened"
+  "checked": "2026-12-15"
  },
  {
   "id": "afo-bergstrom-research-award",
   "n": "AFO E. Alexander Bergstrom Memorial Research Award",
   "f": "Association of Field Ornithologists",
   "c": "Research grant",
-  "s": "watch",
-  "d": null,
-  "dt": "An aggregator expects a February 2027 deadline; the last firm date found was Feb 10, 2025",
-  "a": "Up to $1,000 (domestic) or $1,500 (Latin American applicants)",
-  "e": "The applicant or the supervisor must be an AFO member. Usually about five awards a year. AFO added a separate Skutch grant for Latin America in 2024, so the Latin American track may have moved.",
-  "u": "https://afonet.org/grants-awards/",
+  "s": "open",
+  "d": "2027-02-10",
+  "dt": "2027 round open; due Feb 10, 2027",
+  "a": "Up to $1,500 each; typically five grants a year",
+  "e": "Bachelor's or master's degree candidates, and individuals outside academia, based in the US or Canada (the fieldwork can be anywhere). PhD students and postdocs are not listed as eligible. The applicant or the research supervisor must be an AFO member. People with large government research grants, or whose supervisors have them, are not eligible. Researchers based in Latin America use the Skutch grants.",
+  "u": "https://afonet.org/grants-awards/bergstrom-grant/",
   "fields": [
    "orni",
    "eco",
@@ -300,14 +298,13 @@
    "color"
   ],
   "stages": [
-   "gr",
-   "pd"
+   "ug",
+   "gr"
   ],
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "2027 date is an estimate"
+  "checked": "2026-12-15"
  },
  {
   "id": "mcz-ernst-mayr-travel-grants",
@@ -317,8 +314,8 @@
   "s": "open",
   "d": "2027-04-01",
   "dt": "Deadlines Oct 15 and Apr 1 each year, 5 PM; decisions within five weeks. Next: Apr 1, 2027",
-  "a": "Up to $2,500 for travel, lodging and supplies",
-  "e": "Open to all, preference for projects using MCZ collections; visits to other museums are considered. A letter or email from each collection you will visit is required. J-1 visa holders need host approval.",
+  "a": "Up to $2,500 for travel, lodging, meals and research supplies",
+  "e": "Open to all, for museum visits that support taxonomic revisions and monographs of neglected taxa; not for largely phylogenetic or biogeographic studies. Preference for projects using MCZ collections; visits to other museums are considered. Two letters of support, and a letter or email from each collection you will visit. J-1 visa holders need host approval.",
   "u": "https://www.mcz.harvard.edu/ernst-mayr-travel-grants",
   "fields": [
    "evo",
@@ -332,8 +329,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "amount from an aggregator; dates read from the MCZ page via search results"
+  "checked": "2026-12-15"
  },
  {
   "id": "mcz-putnam-expedition-grants",
@@ -342,10 +338,10 @@
   "c": "Research grant",
   "s": "watch",
   "d": null,
-  "dt": "Not confirmed",
+  "dt": "Deadlines listed as Oct 1 and Mar 12, without a year",
   "a": "not confirmed",
-  "e": "Field expedition funding from the MCZ; terms and dates not read.",
-  "u": "https://mcz.harvard.edu/putnam-expedition-grants",
+  "e": "Restricted to current MCZ faculty, postdocs and graduate students, so Princeton applicants are not eligible. Supports travel to collect specimens.",
+  "u": "https://www.mcz.harvard.edu/putnam-expedition-grants",
   "fields": [
    "field",
    "eco",
@@ -357,8 +353,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "listed in search results only"
+  "checked": "2026-12-15",
+  "unv": "amount not stated on the page"
  },
  {
   "id": "mcz-biodiversity-postdoctoral-fellowship",
@@ -367,10 +363,10 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Not confirmed",
-  "a": "not confirmed",
-  "e": "Postdoctoral fellowship at the MCZ, which holds a large bird collection.",
-  "u": "https://mcz.harvard.edu/biodiversity-postdoctoral-fellowship-program",
+  "dt": "Applications for 2027-28 are closed. The 2028-29 round opens in spring 2027 with a September 2027 deadline (exact day not posted)",
+  "a": "$67,600 a year plus benefits, $10,000 a year for research and travel, and a relocation allowance",
+  "e": "PhD within the previous three years, with research experience in taxonomy or systematics. The work must aim to discover and formally describe animal species. Open to US and non-US citizens. Needs an MCZ faculty-curator sponsor. Up to two years in Cambridge, MA.",
+  "u": "https://www.mcz.harvard.edu/biodiversity-postdoctoral-fellowship-program",
   "fields": [
    "evo",
    "orni",
@@ -382,8 +378,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "listed in search results only"
+  "checked": "2026-12-15"
  },
  {
   "id": "smbe-young-investigator-travel-award",
@@ -392,10 +387,10 @@
   "c": "Training & travel",
   "s": "watch",
   "d": null,
-  "dt": "2027 deadline not found",
+  "dt": "2027 deadline not posted; the 2026 winners are listed",
   "a": "not confirmed",
-  "e": "SMBE member graduate students and postdocs presenting at the SMBE meeting.",
-  "u": "https://www.smbe.org/young-investigator-travel-award",
+  "e": "Graduate students (enrolled full-time) and postdocs presenting at the annual SMBE meeting. You must be an SMBE member when you apply, at least a month before the meeting.",
+  "u": "https://www.smbe.org/young-investigator-travel-award/",
   "fields": [
    "evo",
    "gen"
@@ -407,7 +402,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "unv": "no 2027 date or amount found"
  },
  {
@@ -442,9 +437,9 @@
   "c": "Graduate fellowship",
   "s": "watch",
   "d": null,
-  "dt": "FY2027 application closed Oct 30, 2026; the next call (FY2028) should open in fall 2027",
-  "a": "not confirmed",
-  "e": "PhD fellowship in STEM fields, including biosciences and chemical and materials sciences. Open to US citizens and nationals (confirm).",
+  "dt": "The FY2027 application ran Aug 3 to Oct 30, 2026. The next call has not been posted",
+  "a": "$43,200 a year stipend for three years, plus full tuition and required fees and up to $5,000 for travel",
+  "e": "US citizens, dual citizens and nationals; permanent residents are not eligible. Must be applying to or within the first two years of a US graduate program in science or engineering, with at least three years remaining. Research must match a topic in the Department of Defense broad agency announcements.",
   "u": "https://ndseg.sysplus.com/",
   "fields": [
    "all"
@@ -455,7 +450,6 @@
   "us": true,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "citizenship rule and amount not read from the program page"
+  "checked": "2026-12-15"
  }
 ]

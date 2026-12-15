@@ -35,9 +35,9 @@
   "s": "open",
   "d": "2027-03-15",
   "dt": "Two cycles a year: Mar 15 (form opens Dec 15; decisions mid-May) and Oct 1 (form opens Jul 1). The Oct 1, 2026 cycle has passed",
-  "a": "$500 to $5,000 for graduate student members; $500 to $2,000 for undergraduate members; up to $1,000 for non-members. Designated funds: up to $2,500 for vision research and $5,000 for astronomy",
+  "a": "$500 to $5,000 for graduate students and $500 to $2,000 for undergraduates who are active members or have an advisor who is; up to $1,000 for others. Designated funds, open to non-members: up to $2,500 for vision research and $5,000 for astronomy",
   "e": "Undergraduate and graduate students (postdocs are not mentioned and appear excluded). A Sigma Xi membership raises the cap, and the vision-research fund fits this lab's students. Application is on an external portal.",
-  "u": "https://www.sigmaxi.org/programs/grants-in-aid-of-research",
+  "u": "https://www.sigmaxi.org/programs/grants-in-aid-of-research/apply",
   "fields": [
    "all",
    "vision"
@@ -49,7 +49,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "unv": "the year of the Mar 15 deadline is inferred from the cycle"
  },
  {
@@ -57,11 +57,11 @@
   "n": "Wilson Ornithological Society Research Grants",
   "f": "Wilson Ornithological Society",
   "c": "Research grant",
-  "s": "watch",
-  "d": null,
-  "dt": "2026 application period closed; check around the end of 2026 for the next window",
-  "a": "Fuertes: up to two awards of $5,000 a year. Stewart: up to four of $2,000. WOS Research Grants: budgets up to $3,000. Hall/Mayfield: one $2,000 (independent researchers only)",
-  "e": "Applicants should be current WOS members. Fuertes is open to all ornithologists, with graduate students and young professionals preferred; WOS Research Grants are limited to master's and undergraduate students; Hall/Mayfield is for researchers without institutional funds.",
+  "s": "open",
+  "d": "2027-02-01",
+  "dt": "2027 application period open; closes Feb 1, 2027, at midnight CST",
+  "a": "Fuertes: up to two awards of $4,000 a year. Stewart: up to four of $2,000. WOS Research Grants: budgets up to $3,000. Hall/Mayfield: one of up to $1,000 (independent researchers only)",
+  "e": "Membership is not required to apply, but winners must join WOS before receiving an award. Fuertes is open to all ornithologists, with graduate students and young professionals preferred. WOS Research Grants cover any area of ornithology, with two awards limited to master's students and two to undergraduates. Stewart prefers bird movement or economic ornithology. Hall/Mayfield is for non-professionals without institutional funds.",
   "u": "https://wilsonsociety.org/awards/research-grants/",
   "fields": [
    "orni",
@@ -72,14 +72,14 @@
    "color"
   ],
   "stages": [
+   "ug",
    "gr",
    "pd"
   ],
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "no 2027 date posted"
+  "checked": "2026-12-15"
  },
  {
   "id": "aos-bridge-completion-grants",
@@ -107,7 +107,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "unv": "no new call confirmed"
  },
  {
@@ -132,7 +132,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "unv": "deadline from the seed list, not re-read"
  },
  {
@@ -167,7 +167,7 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "The 2026 call closed about Sep 9, 2026; the 2027 call is not posted",
+  "dt": "The 2026 call closed Sep 9, 2026; the 2027 call is not posted",
   "a": "not stated per fellow (about EUR 434M total call budget for 2026)",
   "e": "European Fellowships (12 to 24 months) are open to any nationality; Global Fellowships need EU or associated-country nationality or long residency plus a return phase. A route to a European host lab.",
   "u": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2026",
@@ -180,7 +180,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-15",
   "unv": "2027 call dates not posted"
  },
  {
@@ -218,10 +218,10 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Posted periodically with no fixed annual date; ask the AMNH ornithology department",
+  "dt": "Offered periodically with no fixed annual date; the page says to ask Dr. Brian Smith when the next positions will be posted",
   "a": "not published",
-  "e": "For the evolutionary biology of birds.",
-  "u": "https://www.amnh.org/our-research/vertebrate-zoology/ornithology/grants",
+  "e": "Postdoctoral fellowship in ornithology at AMNH, paid from the Frank M. Chapman Memorial Fund. The page gives no eligibility details.",
+  "u": "https://www.amnh.org/research/vertebrate-zoology/ornithology/grants",
   "fields": [
    "orni",
    "eco",
@@ -236,8 +236,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "from the seed list; the AMNH page blocks my fetch"
+  "checked": "2026-12-15",
+  "unv": "amount and eligibility are not stated on the page"
  },
  {
   "id": "amnh-collection-study-grants",
@@ -271,8 +271,8 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "The 2027-28 deadline was Oct 15, 2026 (passed); fellowships run Jun 1 to May 30, with decisions in mid-March. Next call expected around Oct 2027",
-  "a": "Predoctoral $45,000 a year plus up to $5,000 research; postdoctoral about $57,000 to $60,000 (sources differ); 10-week graduate fellowships $10,000",
+  "dt": "The deadline for fellowships starting Jun 1, 2027 to May 30, 2028 was Oct 15, 2026 (passed). Decisions come in mid-March. The next deadline has not been posted",
+  "a": "Predoctoral $45,000 a year; postdoctoral and senior $60,000 a year; each plus up to $5,000 a year for research. Ten-week graduate fellowships $10,000",
   "e": "Predoctoral (enrolled PhD candidates), postdoctoral (doctorate done by the start) and senior (PhD 5+ years) fellows work with Smithsonian staff, including the National Museum of Natural History. Apply through SOLAA.",
   "u": "https://fellowships.si.edu/SIFP",
   "fields": [
@@ -290,8 +290,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "the official page looked outdated; amounts from aggregators"
+  "checked": "2026-12-15"
  },
  {
   "id": "field-museum-visiting-scholarships",
@@ -353,9 +352,9 @@
   "c": "Travel & small grant",
   "s": "watch",
   "d": null,
-  "dt": "Cycle not confirmed",
-  "a": "$500 to $1,500, partly covering travel (search result)",
-  "e": "Grants for bird research using the Carnegie Museum's collections.",
+  "dt": "Applications are due Nov 1 each year, with awards announced Feb 1. The Nov 1, 2026 date has passed",
+  "a": "Generally $500 to $1,500, partly covering travel",
+  "e": "Visiting scientists and students doing morphological research on birds in the Carnegie Museum collections. Normally awarded once per person. Send one PDF by email with a cover page, two-page project description, CV and budget.",
   "u": "https://carnegiemnh.org/wp-content/uploads/2025/09/LivezeyGrantApplication.pdf",
   "fields": [
    "orni",
@@ -369,8 +368,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "from the application PDF in search results: confirm dates and eligibility"
+  "checked": "2026-12-15"
  },
  {
   "id": "burke-museum-collections-study-grants",
