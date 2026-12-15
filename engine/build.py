@@ -6,7 +6,11 @@ Reads   catalog/programs/*.json  (one program per file, or a list per file)
 Writes  data/programs.json       (the whole catalog as one list)
         index.html               (single self-contained page with the data embedded)
 
-Usage:  python3 engine/build.py [--check]
+Usage:  python3 engine/build.py [--check] [--date YYYY-MM-DD]
+
+--date pins "today" (used to move passed deadlines to Watch and to stamp the
+page). CI uses it with the date in version.json, so the "is index.html current"
+check doesn't start failing just because a deadline passed after the last build.
 """
 import json, glob, os, re, sys, datetime
 
@@ -14,6 +18,8 @@ import json, glob, os, re, sys, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENG = os.path.join(ROOT, "engine")
 TODAY = datetime.date.today().isoformat()
+if "--date" in sys.argv:
+    TODAY = datetime.date.fromisoformat(sys.argv[sys.argv.index("--date") + 1]).isoformat()
 
 TYPES = {"Research grant", "Career award", "Postdoc fellowship", "Graduate fellowship",
          "Undergraduate program", "Prize", "Pilot / seed", "Training & travel",

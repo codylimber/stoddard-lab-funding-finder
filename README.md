@@ -5,7 +5,7 @@ Grants, fellowships and travel funds for the Stoddard Lab at Princeton EEB (avia
 ## Update it
 1. Edit rows in `catalog/programs/*.json` (`lab-societies.json`, `princeton.json`, `general-reused.json`) and tips in `catalog/notes.json`.
 2. Run `python3 engine/build.py` (`--check` validates only).
-3. Commit `index.html` and `data/programs.json`.
+3. Commit `index.html`, `data/programs.json` and `version.json`.
 
 Rows with an `unv` field show an "unconfirmed" tag. Remove it only after reading the funder's own page. Princeton rows use ids starting `princeton-` and an optional `pu` step `{d, t, u}`.
 

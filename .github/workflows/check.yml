@@ -20,9 +20,12 @@ jobs:
         run: |
           python3 engine/build.py --check
           cp index.html /tmp/index.before
-          python3 engine/build.py
-          # the page date stamp changes daily, so compare ignoring it
-          diff <(sed 's/"updated":"[^"]*"//' /tmp/index.before) <(sed 's/"updated":"[^"]*"//' index.html) >/dev/null || { echo "index.html is out of date: run python3 engine/build.py and commit"; exit 1; }
+          # Rebuild as of the date the committed page was built (version.json), so a
+          # deadline passing since then doesn't count as "out of date". The page itself
+          # marks passed deadlines as closed in the browser.
+          BUILT=$(python3 -c 'import json; print(json.load(open("version.json"))["built"])')
+          python3 engine/build.py --date "$BUILT"
+          diff <(sed 's/"updated":"[^"]*"//' /tmp/index.before) <(sed 's/"updated":"[^"]*"//' index.html) >/dev/null || { echo "index.html is out of date: run python3 engine/build.py and commit index.html, data/programs.json and version.json"; exit 1; }
       - name: Open the weekly recheck worklist
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
