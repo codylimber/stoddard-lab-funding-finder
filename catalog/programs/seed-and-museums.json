@@ -142,10 +142,10 @@
   "c": "Research grant",
   "s": "open",
   "d": "2026-12-15",
-  "dt": "Same cycle as the student research grants (Dec 15, 2026)",
-  "a": "about $500 to $2,000 (aggregator)",
+  "dt": "Same online application and deadline as the student research grants: Dec 15, 2026, 11:59 PM PST",
+  "a": "$500 to $2,000 (range stated for all ABS research grants)",
   "e": "Students and other researchers based in developing nations. Relevant only to collaborators from those countries.",
-  "u": "https://www.animalbehaviorsociety.org/",
+  "u": "https://www.animalbehaviorsociety.org/web/awards-srg.php",
   "fields": [
    "behav",
    "eco"
@@ -157,8 +157,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "aggregator listing; the linked ABS page was not readable"
+  "checked": "2026-11-30",
+  "unv": "facts read from the ABS student grants page; the dedicated Developing Nations page (awards-developing.php) did not load"
  },
  {
   "id": "msca-postdoctoral-fellowships",
@@ -191,9 +191,9 @@
   "s": "open",
   "d": "2026-11-30",
   "dt": "Submission deadline Nov 30, 2026; awards announced by Apr 2, 2027. One competition a year",
-  "a": "$1,000 to $3,500 (one aggregator says up to $2,000)",
-  "e": "For the evolutionary biology of birds, with specimen-based and expedition work favored. The seed list says graduate students only; no salary or stipend is funded. Birds go to Chapman, not the general Collection Study Grants.",
-  "u": "https://www.amnh.org/our-research/vertebrate-zoology/ornithology/grants",
+  "a": "$1,000 to $3,500 (typical range)",
+  "e": "Graduate students, for research focused on the evolutionary biology of birds, especially specimen-based and expedition work. Salaries and stipends are not funded. Recent success rates about 20 to 30 percent. Birds go to Chapman, not the general Collection Study Grants.",
+  "u": "https://www.amnh.org/research/vertebrate-zoology/ornithology/grants",
   "fields": [
    "orni",
    "eco",
@@ -208,8 +208,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "dates match two search results, but the AMNH page blocks my fetch: confirm amount and eligibility"
+  "checked": "2026-11-30"
  },
  {
   "id": "amnh-chapman-postdoc-fellowship",
@@ -218,10 +217,10 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Posted periodically with no fixed annual date; ask the AMNH ornithology department",
+  "dt": "Offered periodically with no fixed annual date; the page says to contact Dr. Brian Smith about the next posting",
   "a": "not published",
   "e": "For the evolutionary biology of birds.",
-  "u": "https://www.amnh.org/our-research/vertebrate-zoology/ornithology/grants",
+  "u": "https://www.amnh.org/research/vertebrate-zoology/ornithology/grants",
   "fields": [
    "orni",
    "eco",
@@ -236,8 +235,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "from the seed list; the AMNH page blocks my fetch"
+  "checked": "2026-11-30"
  },
  {
   "id": "amnh-collection-study-grants",

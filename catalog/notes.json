@@ -55,6 +55,10 @@
  },
  "changes": [
   {
+   "b": "New: Anthropic's Claude Conjectures grants (Dec 17, 2026).",
+   "t": "Anthropic published a catalog of AI-generated molecular-biology conjectures and is funding academic and nonprofit labs to test them: $120,000 cash plus $100,000 in Claude credits each, rolling applications, reviews from January 2027. Most conjectures are genome and protein-structure claims, so few will fit the lab's organismal work, but it is listed so people know it exists."
+  },
+  {
    "b": "NSF DEB and IOS no longer accept DDIGs.",
    "t": "Dissertation Improvement Grants from the Division of Environmental Biology and the Division of Integrative Organismal Systems were discontinued, so ecology and evolution students rely on society and fellowship money. Existing awards are unaffected."
   },

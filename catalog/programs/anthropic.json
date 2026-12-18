@@ -1,0 +1,26 @@
+[
+ {
+  "id": "anthropic-claude-conjectures-exploration-grants",
+  "n": "Claude Conjectures Exploration Grants (test an AI-generated biology conjecture)",
+  "f": "Anthropic",
+  "c": "Research grant",
+  "s": "rolling",
+  "d": null,
+  "dt": "Applications opened Dec 17, 2026 and are accepted on a rolling basis; Anthropic expects to start reviewing in January 2027 and may review in batches. Apply separately for each conjecture, from that conjecture's page; once a conjecture is awarded or Anthropic starts testing it, it closes to new applications",
+  "a": "$120,000 cash (up to $20,000 of it for indirect costs) plus $100,000 in Claude credits (expire one year after delivery); one grant per conjecture. A conjecture's page can state different amounts. Larger follow-on awards are possible after progress is shared publicly",
+  "e": "Open to academic and nonprofit institutions (US 501(c)(3) or public universities; non-US nonprofit or public institutions in countries Anthropic can lawfully pay; no for-profits; not eligible if the institution or any research site is in China, Russia, Iran, Cuba, Belarus, Myanmar, North Korea, Sudan, Syria or occupied Ukrainian regions). The lead researcher must be able to lead independent research (for example a PI); students and postdocs may apply with their PI's approval if the institution can receive the funds. Needs the institution's signed approval and membership of an eligible Claude Team or Enterprise plan (a free Team plan for scientists is available through Anthropic's program). Conjectures are molecular-biology claims mined from public genome and protein-structure data, so most will not fit organismal or ecological work; listed here for awareness. Grantees are asked to share results, including null results, publicly within six months. Experimental plans get a biosecurity review.",
+  "u": "https://conjectures.claude.com/about",
+  "fields": [
+   "all"
+  ],
+  "stages": [
+   "gr",
+   "pd",
+   "tt"
+  ],
+  "us": false,
+  "nom": false,
+  "added": "2026-12-18",
+  "checked": "2026-12-18"
+ }
+]
