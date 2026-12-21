@@ -33,9 +33,9 @@
   "c": "Career award",
   "s": "watch",
   "d": null,
-  "dt": "2027 cycle: letter of intent was due Aug 14, 2026; invited full proposals due Jan 11, 2027 (invitation only). Next cycle's letter of intent is expected around Aug 2027",
+  "dt": "2027 cycle: letter of intent was due Aug 14, 2026; invited full proposals due Jan 11, 2027. The next cycle's dates are not posted",
   "a": "$560,000 over five years",
-  "e": "Bridges advanced postdoctoral training and the first three years as faculty; for researchers moving from the physical or computational sciences into biology, which fits structural-color work. One listing gives 12 to 60 months of postdoctoral experience; the RFP controls.",
+  "e": "Bridges advanced postdoctoral training and the first three years as faculty, for researchers moving from the physical or computational sciences into biology. US and Canadian citizens, permanent residents and temporary residents; 12 to 60 months of postdoctoral experience; PhD in math, physics, chemistry, CS, statistics or engineering (biology PhDs need an exception). No institutional nomination.",
   "u": "https://www.bwfund.org/grants/interfaces-in-science/career-awards-at-the-scientific-interface/",
   "fields": [
    "color",
@@ -47,10 +47,9 @@
    "pd"
   ],
   "us": false,
-  "nom": true,
+  "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "eligibility rules and next-cycle dates not read from the RFP"
+  "checked": "2026-12-21"
  },
  {
   "id": "humboldt-research-fellowship",
@@ -59,10 +58,10 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Sources conflict: calls on Mar 15 and Jul 15, 2026 or a Nov 15, 2026 call. Confirm on the foundation's page",
-  "a": "About EUR 3,000 to 3,600 a month plus benefits (sources differ)",
-  "e": "Postdocs of any nationality hosting at a German institution (for example the Max Planck institutes in Seewiesen or Konstanz). Choose a host and approach them first.",
-  "u": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship-for-postdocs",
+  "dt": "The November 2026 call is full; the next call opens Mar 15, 2027. Calls open Mar 15, Jul 15 and Nov 15 and close at 800 applications; a new procedure is to be published Feb 2027",
+  "a": "EUR 3,000 a month plus benefits (postdocs); EUR 3,600 for experienced researchers",
+  "e": "Doctorate within the last four years (extensions for career breaks), not a German national, and no more than 90 days in Germany in the 18 months before applying. Needs a host at a German institution (for example the Max Planck institutes in Seewiesen or Konstanz). 6 to 24 months.",
+  "u": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
   "fields": [
    "all"
   ],
@@ -72,19 +71,18 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "dates and stipend conflict across secondary sources; the URL was not read"
+  "checked": "2026-12-21"
  },
  {
   "id": "newton-international-fellowships",
   "n": "Newton International Fellowships",
   "f": "The Royal Society and British Academy",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "d": null,
-  "dt": "One guide lists Mar 11, 2027; an Oxford listing says March 2027 to be confirmed",
-  "a": "Up to GBP 280,000 over 2 years (one source)",
-  "e": "For early-career researchers from outside the UK to work at a UK institution (for example Bristol, Exeter or Cambridge for animal color and vision).",
+  "s": "open",
+  "d": "2027-03-10",
+  "dt": "2027 round opens Jan 13, 2027 and closes Mar 10, 2027; decisions by Aug 31, 2027",
+  "a": "Up to GBP 280,000 over two years",
+  "e": "Non-UK scientists based outside the UK without UK citizenship; any nationality. PhD by the closing date and no more than five years of postdoctoral experience. Needs a UK sponsor (one application per sponsor per round), for example Bristol, Exeter or Cambridge for animal color and vision.",
   "u": "https://royalsociety.org/grants/newton-international/",
   "fields": [
    "all"
@@ -95,8 +93,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "dates and amount from secondary sources; the URL was not read"
+  "checked": "2026-12-21"
  },
  {
   "id": "schmidt-science-fellows",
@@ -120,20 +117,20 @@
   "us": false,
   "nom": true,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "amount from an aggregator; confirm whether Princeton nominates"
+  "checked": "2026-12-21",
+  "unv": "stipend not stated on the funder pages read; confirm whether Princeton is a nominating partner"
  },
  {
   "id": "nsf-physics-of-living-systems",
   "n": "NSF Physics of Living Systems (PoLS)",
   "f": "National Science Foundation (MPS Physics)",
   "c": "Research grant",
-  "s": "watch",
+  "s": "rolling",
   "d": null,
-  "dt": "Now part of the consolidated MPS Physics solicitation NSF 26-523; target dates sit on the program page, not the solicitation",
-  "a": "not confirmed",
+  "dt": "Run through the MPS Physics solicitation NSF 26-523; proposals accepted anytime",
+  "a": "No PoLS-specific amount; about $180M across all MPS Physics programs",
   "e": "Physics-led research on living systems, including optics and mechanics of biological structures. Email the program officers before submitting.",
-  "u": "https://www.nsf.gov/funding/opportunities/pols-physics-living-systems/6673",
+  "u": "https://www.nsf.gov/funding/opportunities/pols-physics-living-systems/pd26-7246",
   "fields": [
    "color",
    "optics",
@@ -146,8 +143,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "no target date confirmed for 2026-27"
+  "checked": "2026-12-21"
  },
  {
   "id": "afosr-bio-inspired-research-baa",
@@ -206,11 +202,11 @@
   "n": "APS Lewis and Clark Fund for Exploration and Field Research",
   "f": "American Philosophical Society",
   "c": "Research grant",
-  "s": "open",
-  "d": "2026-11-16",
-  "dt": "Applications due Nov 16, 2026 and letters of support Nov 13, 2026; notification in April 2027",
-  "a": "Up to about $5,400 per award (third-party listing)",
-  "e": "Field research and exploration, with doctoral students the main applicants (two letters, one from the advisor). Projects start May 2027 or later. Reapplication allowed after two years; preference to first-time applicants.",
+  "s": "watch",
+  "d": null,
+  "dt": "2026-27 cycle: applications were due Nov 16, 2026 and letters Nov 13, 2026; notification April 2027. The next deadline is not posted",
+  "a": "Several hundred dollars up to about $5,400",
+  "e": "Doctoral students doing field research and exploration (two letters, one from the advisor); postdocs, master's candidates and undergraduates are not eligible. Open to US citizens and residents; foreign applicants must be based at a US institution. Projects start May 2027 or later. Reapplication allowed after two years.",
   "u": "https://www.amphilsoc.org/grants/research",
   "fields": [
    "eco",
@@ -224,8 +220,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "postdoc eligibility and the amount are from secondary listings"
+  "checked": "2026-12-21"
  },
  {
   "id": "rufford-small-grants",
@@ -282,14 +277,14 @@
  },
  {
   "id": "afo-bergstrom-research-award",
-  "n": "AFO E. Alexander Bergstrom Memorial Research Award",
+  "n": "AFO E. Alexander Bergstrom Memorial Research Grant",
   "f": "Association of Field Ornithologists",
   "c": "Research grant",
-  "s": "watch",
-  "d": null,
-  "dt": "An aggregator expects a February 2027 deadline; the last firm date found was Feb 10, 2025",
-  "a": "Up to $1,000 (domestic) or $1,500 (Latin American applicants)",
-  "e": "The applicant or the supervisor must be an AFO member. Usually about five awards a year. AFO added a separate Skutch grant for Latin America in 2024, so the Latin American track may have moved.",
+  "s": "open",
+  "d": "2027-02-10",
+  "dt": "The 2027 round is open; applications due Feb 10, 2027",
+  "a": "Up to $1,500; typically five grants a year",
+  "e": "Individuals based in the US or Canada (the study can be anywhere) who are AFO members at the time of application. Students, including bachelor's and master's candidates, and people outside academia are eligible; holders of large government research grants are not. AFO runs a separate Skutch grant for Latin America.",
   "u": "https://afonet.org/grants-awards/",
   "fields": [
    "orni",
@@ -306,8 +301,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "2027 date is an estimate"
+  "checked": "2026-12-21"
  },
  {
   "id": "mcz-ernst-mayr-travel-grants",

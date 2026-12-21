@@ -5,10 +5,9 @@
   "f": "Animal Behavior Society",
   "c": "Research grant",
   "s": "watch",
-  "d": null,
-  "dt": "Same online application and deadline as the student research grants: Dec 15, 2026, 11:59 PM PST",
+  "dt": "2026-27 cycle closed Dec 15, 2026, 11:59 PM PST; the next deadline is not posted",
   "a": "$500 to $2,000 (range stated for all ABS research grants)",
-  "e": "Students and other researchers based in developing nations. Relevant only to collaborators from those countries.",
+  "e": "Applicants must live in and do research in a developing country (World Bank classification, excluding high-income economies). Open to ABS student members and to more established researchers. Relevant only to collaborators from those countries.",
   "u": "https://www.animalbehaviorsociety.org/web/awards-srg.php",
   "fields": [
    "behav",
@@ -20,9 +19,9 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "facts read from the ABS student grants page; the dedicated Developing Nations page (awards-developing.php) did not load",
   "added": "2026-11-09",
-  "checked": "2026-11-30"
+  "checked": "2026-12-21",
+  "d": null
  },
  {
   "id": "abs-student-research-grants",
@@ -30,8 +29,7 @@
   "f": "Animal Behavior Society",
   "c": "Research grant",
   "s": "watch",
-  "d": null,
-  "dt": "2026-2027 cycle open; deadline Dec 15, 2026, 11:59 PM PST",
+  "dt": "2026-27 cycle closed Dec 15, 2026, 11:59 PM PST; the next deadline is not posted",
   "a": "$500 to $2,000, depending on the grant category",
   "e": "Graduate students who are active ABS members. Only one ABS research grant per lifetime. A diversity, equity and inclusion statement is required.",
   "u": "https://www.animalbehaviorsociety.org/web/awards-srg.php",
@@ -47,17 +45,19 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-30"
+  "checked": "2026-12-21",
+  "d": null
  },
  {
   "id": "afo-bergstrom-research-award",
-  "n": "AFO E. Alexander Bergstrom Memorial Research Award",
+  "n": "AFO E. Alexander Bergstrom Memorial Research Grant",
   "f": "Association of Field Ornithologists",
   "c": "Research grant",
-  "s": "watch",
-  "dt": "An aggregator expects a February 2027 deadline; the last firm date found was Feb 10, 2025",
-  "a": "Up to $1,000 (domestic) or $1,500 (Latin American applicants)",
-  "e": "The applicant or the supervisor must be an AFO member. Usually about five awards a year. AFO added a separate Skutch grant for Latin America in 2024, so the Latin American track may have moved.",
+  "s": "open",
+  "d": "2027-02-10",
+  "dt": "The 2027 round is open; applications due Feb 10, 2027",
+  "a": "Up to $1,500; typically five grants a year",
+  "e": "Individuals based in the US or Canada (the study can be anywhere) who are AFO members at the time of application. Students, including bachelor's and master's candidates, and people outside academia are eligible; holders of large government research grants are not. AFO runs a separate Skutch grant for Latin America.",
   "u": "https://afonet.org/grants-awards/",
   "fields": [
    "orni",
@@ -73,10 +73,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "2027 date is an estimate",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "d": null
+  "checked": "2026-12-21"
  },
  {
   "id": "afosr-bio-inspired-research-baa",
@@ -325,10 +323,9 @@
   "f": "American Philosophical Society",
   "c": "Research grant",
   "s": "watch",
-  "d": null,
-  "dt": "Applications due Nov 16, 2026 and letters of support Nov 13, 2026; notification in April 2027",
-  "a": "Up to about $5,400 per award (third-party listing)",
-  "e": "Field research and exploration, with doctoral students the main applicants (two letters, one from the advisor). Projects start May 2027 or later. Reapplication allowed after two years; preference to first-time applicants.",
+  "dt": "2026-27 cycle: applications were due Nov 16, 2026 and letters Nov 13, 2026; notification April 2027. The next deadline is not posted",
+  "a": "Several hundred dollars up to about $5,400",
+  "e": "Doctoral students doing field research and exploration (two letters, one from the advisor); postdocs, master's candidates and undergraduates are not eligible. Open to US citizens and residents; foreign applicants must be based at a US institution. Projects start May 2027 or later. Reapplication allowed after two years.",
   "u": "https://www.amphilsoc.org/grants/research",
   "fields": [
    "eco",
@@ -341,9 +338,9 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "postdoc eligibility and the amount are from secondary listings",
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-12-21",
+  "d": null
  },
  {
   "id": "arvo-foundation-travel-grants",
@@ -432,10 +429,9 @@
   "f": "Burke Museum, University of Washington",
   "c": "Travel & small grant",
   "s": "watch",
-  "d": null,
-  "dt": "2027 cycle due Dec 15, 2026; the application link will be posted on the page",
-  "a": "not confirmed",
-  "e": "Graduate students and postdocs visiting Burke collections. Special weight to Pacific Northwest projects and to projects spanning more than one collection.",
+  "dt": "2027 cycle closed Dec 15, 2026; recipients notified by Jan 15, 2027. The next deadline is not posted",
+  "a": "Typically $500 to $2,000 for travel, housing and subsistence while visiting",
+  "e": "Graduate students and postdocs visiting Burke collections. Not available to researchers within daily commuting distance of the museum. Special weight to Pacific Northwest projects and to projects spanning more than one collection.",
   "u": "https://www.burkemuseum.org/collections-and-research/collections-study-grants",
   "fields": [
    "orni",
@@ -449,9 +445,9 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "amount not read",
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-12-21",
+  "d": null
  },
  {
   "id": "bwf-career-awards-scientific-interface",
@@ -459,9 +455,9 @@
   "f": "Burroughs Wellcome Fund",
   "c": "Career award",
   "s": "watch",
-  "dt": "2027 cycle: letter of intent was due Aug 14, 2026; invited full proposals due Jan 11, 2027 (invitation only). Next cycle's letter of intent is expected around Aug 2027",
+  "dt": "2027 cycle: letter of intent was due Aug 14, 2026; invited full proposals due Jan 11, 2027. The next cycle's dates are not posted",
   "a": "$560,000 over five years",
-  "e": "Bridges advanced postdoctoral training and the first three years as faculty; for researchers moving from the physical or computational sciences into biology, which fits structural-color work. One listing gives 12 to 60 months of postdoctoral experience; the RFP controls.",
+  "e": "Bridges advanced postdoctoral training and the first three years as faculty, for researchers moving from the physical or computational sciences into biology. US and Canadian citizens, permanent residents and temporary residents; 12 to 60 months of postdoctoral experience; PhD in math, physics, chemistry, CS, statistics or engineering (biology PhDs need an exception). No institutional nomination.",
   "u": "https://www.bwfund.org/grants/interfaces-in-science/career-awards-at-the-scientific-interface/",
   "fields": [
    "color",
@@ -473,10 +469,9 @@
    "pd"
   ],
   "us": false,
-  "nom": true,
-  "unv": "eligibility rules and next-cycle dates not read from the RFP",
+  "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -531,7 +526,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-12-21"
  },
  {
   "id": "cornell-rose-postdoctoral-fellowship",
@@ -581,7 +576,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-21"
  },
  {
   "id": "esa-forrest-shreve-fund",
@@ -694,7 +689,7 @@
   "f": "U.S. Department of State",
   "c": "Training & travel",
   "s": "watch",
-  "dt": "2027-28 competition opened Mar 31, 2026; national deadline not confirmed; next competition expected to open around spring 2027",
+  "dt": "2027-28 competition closed Oct 6, 2026; the 2028-29 application launches spring 2027 (no deadline posted yet)",
   "a": "not listed",
   "e": "Funds study, research, or teaching abroad for US citizens who are graduating seniors, recent grads, or grad students. Enrolled students usually apply through a campus Fulbright adviser, who sets an earlier deadline.",
   "u": "https://us.fulbrightonline.org/",
@@ -707,9 +702,8 @@
   ],
   "us": true,
   "nom": false,
-  "unv": "Official Fulbright site could not be fetched; dates come from university advising pages.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -717,10 +711,11 @@
   "n": "HFSP Cross-Disciplinary Fellowship",
   "f": "Human Frontier Science Program Organization",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "dt": "Next call expected spring 2027 (same timeline as Long-Term Fellowships)",
-  "a": "3-year fellowship (amount not confirmed)",
-  "e": "For PhDs from non-biology fields (physics, chemistry, math, engineering, CS) who have not worked in life sciences and want to move into biology in a new country.",
+  "s": "open",
+  "d": "2027-05-11",
+  "dt": "2028 fellowships: portal opens Mar 10, 2027; letter of intent must be started by May 4 and submitted by May 11, 2027, 9:00 am ET; full proposals due Sep 21, 2027",
+  "a": "3 years (36 months): living allowance plus research and travel allowance",
+  "e": "PhD from a non-biological discipline (physics, chemistry, math, engineering, CS) with little or no life-science experience, awarded no more than 3 years before the deadline. Any nationality, but you cannot host in the country of your nationality.",
   "u": "https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships",
   "fields": [
    "all"
@@ -730,20 +725,20 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Official hfsp.org page could not be fetched; details confirmed via host-institution notices",
+  "unv": "amounts are in an appendix that was not read",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-12-21"
  },
  {
   "id": "hfsp-long-term-fellowship",
   "n": "HFSP Long-Term Fellowship",
   "f": "Human Frontier Science Program Organization",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "dt": "Next call expected spring 2027 (2027 fellowships: LOI by May 2026, full proposal Sept 24, 2026)",
-  "a": "3-year fellowship (amount not confirmed)",
-  "e": "PhD in biology; aimed at researchers moving to a new country for frontier life-science research.",
+  "s": "open",
+  "d": "2027-05-11",
+  "dt": "2028 fellowships: portal opens Mar 10, 2027; letter of intent must be started by May 4 and submitted by May 11, 2027, 9:00 am ET; full proposals due Sep 21, 2027",
+  "a": "3 years (36 months): living allowance plus research and travel allowance",
+  "e": "PhD on a biological topic, awarded no more than 3 years before the deadline. Any nationality, but you cannot host in the country of your nationality; non-member nationals must host in an HFSPO member country. Needs at least one lead-author research paper.",
   "u": "https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships",
   "fields": [
    "all"
@@ -753,10 +748,9 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Official hfsp.org page could not be fetched; dates confirmed via host-institution notices",
+  "unv": "amounts are in an appendix that was not read",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-12-21"
  },
  {
   "id": "hhmi-gilliam-fellows",
@@ -764,7 +758,7 @@
   "f": "Howard Hughes Medical Institute",
   "c": "Graduate fellowship",
   "s": "watch",
-  "dt": "2027 competition closed Oct 27, 2026; next call expected to open around Sep 2027",
+  "dt": "2027 competition closed Oct 27, 2026; the page says the next competition opens Sep 1, 2027",
   "a": "Up to $65,000/yr for up to 3 years ($50K stipend, $5K discretionary, $10K institutional allowance)",
   "e": "Student and PhD adviser apply together; student must be in year 2 or 3 of a biological/biomedical PhD (MD-PhD eligible). The adviser completes a year-long HHMI mentoring course. International students who can be funded by their institution are eligible; the 2027 guide lists no institutional nomination step.",
   "u": "https://www.hhmi.org/programs/gilliam-fellows",
@@ -777,7 +771,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -786,8 +780,7 @@
   "f": "Howard Hughes Medical Institute",
   "c": "Postdoc fellowship",
   "s": "watch",
-  "d": null,
-  "dt": "Application opened Nov 3, 2026; due Dec 15, 2026, 5 PM ET",
+  "dt": "Applications are closed and the page says the next competition opens in 2028. From 2028 Hanna Gray and Freeman Hrabowski Scholars will be one combined competition",
   "a": "Postdoc salary plus yearly expense funds for up to 2 years; faculty-phase support as Freeman Hrabowski Scholars (dollar amount not listed on page)",
   "e": "PhD/MD with no more than 7 years of postdoctoral experience as of Dec 15, 2026, in basic biological or biomedical science at an HHMI-eligible institution. Must plan to start a tenure-track job by May 1, 2030. Must be authorized to work in the US (no citizenship requirement).",
   "u": "https://www.hhmi.org/hgf-mpd",
@@ -800,7 +793,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-21",
+  "d": null
  },
  {
   "id": "humboldt-research-fellowship",
@@ -808,10 +802,10 @@
   "f": "Alexander von Humboldt Foundation",
   "c": "Postdoc fellowship",
   "s": "watch",
-  "dt": "Sources conflict: calls on Mar 15 and Jul 15, 2026 or a Nov 15, 2026 call. Confirm on the foundation's page",
-  "a": "About EUR 3,000 to 3,600 a month plus benefits (sources differ)",
-  "e": "Postdocs of any nationality hosting at a German institution (for example the Max Planck institutes in Seewiesen or Konstanz). Choose a host and approach them first.",
-  "u": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship-for-postdocs",
+  "dt": "The November 2026 call is full; the next call opens Mar 15, 2027. Calls open Mar 15, Jul 15 and Nov 15 and close at 800 applications; a new procedure is to be published Feb 2027",
+  "a": "EUR 3,000 a month plus benefits (postdocs); EUR 3,600 for experienced researchers",
+  "e": "Doctorate within the last four years (extensions for career breaks), not a German national, and no more than 90 days in Germany in the 18 months before applying. Needs a host at a German institution (for example the Max Planck institutes in Seewiesen or Konstanz). 6 to 24 months.",
+  "u": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
   "fields": [
    "all"
   ],
@@ -820,9 +814,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "dates and stipend conflict across secondary sources; the URL was not read",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -883,9 +876,9 @@
   "f": "Life Sciences Research Foundation",
   "c": "Postdoc fellowship",
   "s": "watch",
-  "dt": "Next call expected summer 2027 (last cycle closed Oct 1, 2026; letters due Nov 1, 2026)",
+  "dt": "Last cycle closed Oct 1, 2026 (letters Nov 1, 2026). The portal opens Aug 15 each cycle; the 2027 call is not yet posted",
   "a": "not listed (number of awards depends on fundraising)",
-  "e": "Within 5 years of PhD/MD/DVM as of the deadline; can apply before defending. Open to US and non-US citizens; non-US citizens must work in a US lab. Basic life sciences.",
+  "e": "Within 5 years of PhD/MD/DVM as of the deadline; can apply before defending. Postdoc lab must differ from the thesis lab. Open to US and non-US citizens; non-US citizens must work in a US lab. Postdocs in an HHMI Investigator's lab were excluded in 2026-27. Basic life sciences.",
   "u": "https://lsrf.org/apply/",
   "fields": [
    "all"
@@ -897,7 +890,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -1027,10 +1020,11 @@
   "n": "Newton International Fellowships",
   "f": "The Royal Society and British Academy",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "dt": "One guide lists Mar 11, 2027; an Oxford listing says March 2027 to be confirmed",
-  "a": "Up to GBP 280,000 over 2 years (one source)",
-  "e": "For early-career researchers from outside the UK to work at a UK institution (for example Bristol, Exeter or Cambridge for animal color and vision).",
+  "s": "open",
+  "d": "2027-03-10",
+  "dt": "2027 round opens Jan 13, 2027 and closes Mar 10, 2027; decisions by Aug 31, 2027",
+  "a": "Up to GBP 280,000 over two years",
+  "e": "Non-UK scientists based outside the UK without UK citizenship; any nationality. PhD by the closing date and no more than five years of postdoctoral experience. Needs a UK sponsor (one application per sponsor per round), for example Bristol, Exeter or Cambridge for animal color and vision.",
   "u": "https://royalsociety.org/grants/newton-international/",
   "fields": [
    "all"
@@ -1040,10 +1034,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "dates and amount from secondary sources; the URL was not read",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "d": null
+  "checked": "2026-12-21"
  },
  {
   "id": "nih-f32-parent",
@@ -1051,8 +1043,7 @@
   "f": "National Institutes of Health",
   "c": "Postdoc fellowship",
   "s": "watch",
-  "d": null,
-  "dt": "F-series standard dates Apr 8, Aug 8, Dec 8 (next Dec 8, 2026). Parent NOFO PA-25-423 expires May 2028.",
+  "dt": "F-series standard due dates are Apr 8, Aug 8 and Dec 8 (the Dec 8, 2026 date has passed; NIH's dates page shows no year). Parent NOFO PA-25-423 expires May 8, 2028.",
   "a": "NRSA stipend ($63,480-$77,076 in FY2026 by experience) plus allowance, up to 3 years",
   "e": "Postdocs; citizen, national or permanent resident by award. NCI stopped accepting F32s in Dec 2024; check that your target institute participates.",
   "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
@@ -1065,7 +1056,8 @@
   "us": true,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-21",
+  "d": null
  },
  {
   "id": "nih-k99-r00",
@@ -1088,7 +1080,7 @@
   "nom": false,
   "cd": true,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-21"
  },
  {
   "id": "nsf-bio-core",
@@ -1114,7 +1106,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -1122,8 +1114,9 @@
   "n": "NSF Faculty Early Career Development Program (CAREER), Biological Sciences",
   "f": "U.S. National Science Foundation",
   "c": "Career award",
-  "s": "watch",
-  "dt": "Deadline is the fourth Wednesday in July each year (last was Jul 22, 2026); the 2027 date would be Jul 28 but is not yet confirmed on a current NSF page.",
+  "s": "open",
+  "d": "2027-07-28",
+  "dt": "Next deadline Jul 28, 2027, 5 p.m. local time (fourth Wednesday in July each year). Solicitation NSF 22-586 is still the current version.",
   "a": "BIO minimum $500,000 over 5 years",
   "e": "Untenured assistant professors (or equivalent) at US institutions who integrate research and education. Eligibility is judged at the deadline. CAREER proposals in biology can go to BIO Core topics but follow the CAREER solicitation (NSF 22-586).",
   "u": "https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program",
@@ -1141,10 +1134,9 @@
   "us": false,
   "nom": false,
   "cd": true,
-  "unv": "Could not load the NSF CAREER solicitation page itself; the July rule and BIO minimum come from NSF's May 2026 BIO virtual office hours slides (nsf-gov-resources.nsf.gov) and an NSF webinar page.",
+  "unv": "the BIO $500,000 minimum was read only in a summarized part of NSF 22-586; confirm in the solicitation",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-12-21"
  },
  {
   "id": "nsf-grfp",
@@ -1166,7 +1158,7 @@
   "us": true,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -1174,11 +1166,11 @@
   "n": "NSF Physics of Living Systems (PoLS)",
   "f": "National Science Foundation (MPS Physics)",
   "c": "Research grant",
-  "s": "watch",
-  "dt": "Now part of the consolidated MPS Physics solicitation NSF 26-523; target dates sit on the program page, not the solicitation",
-  "a": "not confirmed",
+  "s": "rolling",
+  "dt": "Run through the MPS Physics solicitation NSF 26-523; proposals accepted anytime",
+  "a": "No PoLS-specific amount; about $180M across all MPS Physics programs",
   "e": "Physics-led research on living systems, including optics and mechanics of biological structures. Email the program officers before submitting.",
-  "u": "https://www.nsf.gov/funding/opportunities/pols-physics-living-systems/6673",
+  "u": "https://www.nsf.gov/funding/opportunities/pols-physics-living-systems/pd26-7246",
   "fields": [
    "color",
    "optics",
@@ -1190,9 +1182,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "no target date confirmed for 2026-27",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -1216,7 +1207,7 @@
   "us": true,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05"
+  "checked": "2026-12-21"
  },
  {
   "id": "nsf-reu-sites",
@@ -1237,7 +1228,7 @@
   "us": true,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -1246,7 +1237,7 @@
   "f": "David and Lucile Packard Foundation",
   "c": "Career award",
   "s": "watch",
-  "dt": "Next cycle expected to start around Jan 2027 (2026 cycle: nominations due Mar 15, 2026; materials due Apr 20, 2026)",
+  "dt": "Annual timeline on the page: institutional nominations Mar 15, applications and letters Apr 20, awards Oct 15 (no year shown; the 2026 class was announced Oct 15, 2026)",
   "a": "$875,000 over 5 years",
   "e": "Faculty in the first three years of their careers in natural/physical sciences (including biology) or engineering; clinical research is not funded. Presidents of 50 invited universities may nominate up to two candidates each.",
   "u": "https://www.packard.org/what-we-fund/science/packard-fellowships-for-science-and-engineering/",
@@ -1258,9 +1249,9 @@
   ],
   "us": false,
   "nom": true,
-  "unv": "2027 dates not posted; Packard is nomination-only, so check with the Princeton Dean for Research whether Princeton is invited in 2027",
+  "unv": "the 2027 deadline year is not on the page; check with the Princeton Dean for Research whether Princeton is invited in 2027",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -1593,9 +1584,9 @@
   ],
   "us": false,
   "nom": true,
-  "unv": "amount from an aggregator; confirm whether Princeton nominates",
+  "unv": "stipend not stated on the funder pages read; confirm whether Princeton is a nominating partner",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -1657,7 +1648,7 @@
   "f": "Simons Foundation",
   "c": "Research grant",
   "s": "watch",
-  "dt": "2027 cycle closed (vision statements were due Oct 16, 2025); next call not yet posted",
+  "dt": "2027 RFA closed: vision statements were due Oct 16, 2025 and full proposals Apr 15, 2026; awards announced Feb 1, 2027. The next call is not posted",
   "a": "$1–4M per year per collaboration for 5 years, renewable",
   "e": "Team grants for faculty-level PIs with research space; no citizenship rule. No funding to institutions in China or Hong Kong.",
   "u": "https://www.simonsfoundation.org/grant/simons-collaborations-in-ecology-and-evolution/",
@@ -1671,7 +1662,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-12-21",
   "d": null
  },
  {
@@ -1704,7 +1695,7 @@
   "f": "Alfred P. Sloan Foundation",
   "c": "Career award",
   "s": "watch",
-  "dt": "Next nomination window expected mid-2027 (2027 fellowships closed Sept 15, 2026)",
+  "dt": "2027 fellowships: the nomination period closed Sep 15, 2026. The next window is not posted",
   "a": "$75,000 over 2 years",
   "e": "Tenure-track, untenured faculty at US or Canadian degree-granting institutions with a PhD in chemistry, computer science, Earth system science, economics, mathematics, neuroscience, physics, or a related field. Life scientists are eligible mainly through neuroscience; there is no separate molecular or computational biology category. Requires a nomination letter from a department head or senior researcher.",
   "u": "https://sloan.org/fellowships",
@@ -1716,9 +1707,8 @@
   ],
   "us": false,
   "nom": true,
-  "unv": "Official Sloan page read showed outdated (2025-cycle) dates; the Sept 15, 2026 closing date came from a secondary listing.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
+  "checked": "2026-12-21",
   "d": null
  },
  {
