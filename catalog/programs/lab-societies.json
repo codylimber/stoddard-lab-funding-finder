@@ -147,9 +147,9 @@
   "n": "Animal Behavior Society Student Research Grants",
   "f": "Animal Behavior Society",
   "c": "Research grant",
-  "s": "open",
-  "d": "2026-12-15",
-  "dt": "2026-2027 cycle open; deadline Dec 15, 2026, 11:59 PM PST",
+  "s": "watch",
+  "d": null,
+  "dt": "2026-27 cycle closed Dec 15, 2026, 11:59 PM PST; the next deadline is not posted",
   "a": "$500 to $2,000, depending on the grant category",
   "e": "Graduate students who are active ABS members. Only one ABS research grant per lifetime. A diversity, equity and inclusion statement is required.",
   "u": "https://www.animalbehaviorsociety.org/web/awards-srg.php",
@@ -165,7 +165,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-30"
+  "checked": "2026-12-21"
  },
  {
   "id": "linnesys-systematics-research-fund",

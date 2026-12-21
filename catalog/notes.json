@@ -4,7 +4,7 @@
   "items": [
    {
     "b": "The big general fellowships come first.",
-    "t": "NSF PRFB (US citizens, PRs and nationals; next full proposal Sep 28, 2027), HHMI Hanna Gray (due Dec 15, 2026), EMBO (Jan 22, 2027) and HFSP fit evolutionary and ecological work. NIH F32 and K99 fit best when framed through a vision-science mission such as the National Eye Institute."
+    "t": "NSF PRFB (US citizens, PRs and nationals; next full proposal Sep 28, 2027), HHMI Hanna Gray (next competition opens 2028), EMBO (Jan 22, 2027) and HFSP fit evolutionary and ecological work. NIH F32 and K99 fit best when framed through a vision-science mission such as the National Eye Institute."
    },
    {
     "b": "Ornithology societies are small but quick.",
@@ -54,6 +54,10 @@
   ]
  },
  "changes": [
+  {
+   "b": "HHMI Hanna Gray skips 2027.",
+   "t": "HHMI's page says applications are closed and the next competition opens in 2028, when Hanna Gray Fellows and Freeman Hrabowski Scholars become one combined competition."
+  },
   {
    "b": "New: Anthropic's Claude Conjectures grants (Dec 17, 2026).",
    "t": "Anthropic published a catalog of AI-generated molecular-biology conjectures and is funding academic and nonprofit labs to test them: $120,000 cash plus $100,000 in Claude credits each, rolling applications, reviews from January 2027. Most conjectures are genome and protein-structure claims, so few will fit the lab's organismal work, but it is listed so people know it exists."
