@@ -5,11 +5,10 @@
   "f": "Animal Behavior Society",
   "c": "Research grant",
   "s": "watch",
-  "d": null,
-  "dt": "Same online application and deadline as the student research grants: Dec 15, 2026, 11:59 PM PST",
+  "dt": "2026-27 cycle closed Dec 15, 2026, 11:59 PM PST; the next deadline is not posted",
   "a": "$500 to $2,000 (range stated for all ABS research grants)",
-  "e": "Students and other researchers based in developing nations. Relevant only to collaborators from those countries.",
-  "u": "https://www.animalbehaviorsociety.org/web/awards-srg.php",
+  "e": "Applicants must live in and do research in a developing country (World Bank classification, excluding high-income economies). Open to ABS student members and to more established researchers. Relevant only to collaborators from those countries.",
+  "u": "https://www.animalbehaviorsociety.org/web/awards-developing.php",
   "fields": [
    "behav",
    "eco"
@@ -20,9 +19,9 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "facts read from the ABS student grants page; the dedicated Developing Nations page (awards-developing.php) did not load",
   "added": "2026-11-09",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28",
+  "d": null
  },
  {
   "id": "abs-student-research-grants",
@@ -30,8 +29,7 @@
   "f": "Animal Behavior Society",
   "c": "Research grant",
   "s": "watch",
-  "d": null,
-  "dt": "2026-2027 cycle open; deadline Dec 15, 2026, 11:59 PM PST",
+  "dt": "2026-27 cycle closed Dec 15, 2026, 11:59 PM PST; the next deadline is not posted",
   "a": "$500 to $2,000, depending on the grant category",
   "e": "Graduate students who are active ABS members. Only one ABS research grant per lifetime. A diversity, equity and inclusion statement is required.",
   "u": "https://www.animalbehaviorsociety.org/web/awards-srg.php",
@@ -47,18 +45,20 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28",
+  "d": null
  },
  {
   "id": "afo-bergstrom-research-award",
   "n": "AFO E. Alexander Bergstrom Memorial Research Award",
   "f": "Association of Field Ornithologists",
   "c": "Research grant",
-  "s": "watch",
-  "dt": "An aggregator expects a February 2027 deadline; the last firm date found was Feb 10, 2025",
-  "a": "Up to $1,000 (domestic) or $1,500 (Latin American applicants)",
-  "e": "The applicant or the supervisor must be an AFO member. Usually about five awards a year. AFO added a separate Skutch grant for Latin America in 2024, so the Latin American track may have moved.",
-  "u": "https://afonet.org/grants-awards/",
+  "s": "open",
+  "d": "2027-02-10",
+  "dt": "2027 round open; due Feb 10, 2027",
+  "a": "Up to $1,500 each; typically five grants a year",
+  "e": "Bachelor's or master's degree candidates, and individuals outside academia, based in the US or Canada (the fieldwork can be anywhere). PhD students and postdocs are not listed as eligible. The applicant or the research supervisor must be an AFO member. People with large government research grants, or whose supervisors have them, are not eligible. Researchers based in Latin America use the Skutch grants.",
+  "u": "https://afonet.org/grants-awards/bergstrom-grant/",
   "fields": [
    "orni",
    "eco",
@@ -68,15 +68,13 @@
    "color"
   ],
   "stages": [
-   "gr",
-   "pd"
+   "ug",
+   "gr"
   ],
   "us": false,
   "nom": false,
-  "unv": "2027 date is an estimate",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "d": null
+  "checked": "2026-12-28"
  },
  {
   "id": "afosr-bio-inspired-research-baa",
@@ -136,10 +134,9 @@
   "f": "American Museum of Natural History",
   "c": "Research grant",
   "s": "watch",
-  "d": null,
-  "dt": "Submission deadline Nov 30, 2026; awards announced by Apr 2, 2027. One competition a year",
+  "dt": "The last deadline was Nov 30, 2026; awards announced by Apr 2, 2027. One competition a year; the next deadline is not posted",
   "a": "$1,000 to $3,500 (typical range)",
-  "e": "Graduate students, for research focused on the evolutionary biology of birds, especially specimen-based and expedition work. Salaries and stipends are not funded. Recent success rates about 20 to 30 percent. Birds go to Chapman, not the general Collection Study Grants.",
+  "e": "Graduate students, for research focused on the evolutionary biology of birds, especially specimen-based and expedition work. Salaries and stipends are not funded. Recent success rates about 20 to 30 percent. The same page also offers separate Collection Study Grants of up to $2,000 for avian systematists visiting the AMNH bird collection (graduate students a priority), with deadlines of Jan 15 and Jul 15 (no year given).",
   "u": "https://www.amnh.org/research/vertebrate-zoology/ornithology/grants",
   "fields": [
    "orni",
@@ -155,7 +152,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28",
+  "d": null
  },
  {
   "id": "amnh-collection-study-grants",
@@ -240,10 +238,11 @@
   "n": "AOS Kessel Fellowships",
   "f": "American Ornithological Society",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "dt": "Application currently closed; the 2026 cycle is complete. Next deadline not posted on the page",
-  "a": "$15,000 each for ornithological research; one $30,000 award for Arctic research",
-  "e": "Early-career researchers: PhD within ten years of the application, or postdocs and PhD students expecting a doctorate. AOS membership is required for citizens of listed countries, including the US and UK.",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "2027 cycle open since Dec 1, 2026; closes Jan 31, 2027, 11:59 PM ET",
+  "a": "$15,000 each for ornithological research; up to two $30,000 grants for Arctic research",
+  "e": "Early-career researchers: PhD within ten years of submission, or PhD students who will hold the doctorate in May 2027. Tenure-track faculty at PhD-granting institutions are not eligible. AOS membership is required for citizens of listed countries, including the US and UK. Apply for only one AOS research grant a year.",
   "u": "https://americanornithology.org/awards-grants/research-grants/kessel-fellowships/",
   "fields": [
    "orni",
@@ -259,10 +258,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "next deadline date not found on the page",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "d": null
+  "checked": "2026-12-28"
  },
  {
   "id": "aos-latin-american-caribbean-conservation-grant",
@@ -294,10 +291,11 @@
   "n": "AOS Student and Postdoctoral Research Grants",
   "f": "American Ornithological Society",
   "c": "Research grant",
-  "s": "watch",
-  "dt": "Application period closed; applicants hear by May 1. Exact deadline not found on the page",
-  "a": "Up to $4,000",
-  "e": "AOS member who is an undergraduate, master's or doctoral student, or a postdoc without access to funds from major granting agencies. One grant per year and two per lifetime. Single PDF of 8 pages or fewer through the AOS Member Portal. Named funds include Bleitz, Carnes, Ficken, Grinnell, Hesse, Mewaldt-King, Nice, Van Tyne and Wetmore.",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "Opened Dec 1, 2026; due Jan 31, 2027, 11:59 PM ET",
+  "a": "Students up to $4,000; postdocs up to $6,000",
+  "e": "AOS member (active for 2027) who is a full-time or recently graduated undergraduate, master's or doctoral student, or a postdoc without access to funds from major granting agencies. One grant per year and two per lifetime. Single PDF of 8 pages or fewer through the AOS Member Portal. Named funds include Bleitz, Carnes, Ficken, Grinnell, Hesse, Mewaldt-King, Nice, Van Tyne and Wetmore.",
   "u": "https://americanornithology.org/awards-grants/research-grants/student-research-grants/",
   "fields": [
    "orni",
@@ -314,10 +312,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "exact deadline not found on the page",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "d": null
+  "checked": "2026-12-28"
  },
  {
   "id": "aps-lewis-and-clark-fund",
@@ -325,11 +321,10 @@
   "f": "American Philosophical Society",
   "c": "Research grant",
   "s": "watch",
-  "d": null,
-  "dt": "Applications due Nov 16, 2026 and letters of support Nov 13, 2026; notification in April 2027",
-  "a": "Up to about $5,400 per award (third-party listing)",
-  "e": "Field research and exploration, with doctoral students the main applicants (two letters, one from the advisor). Projects start May 2027 or later. Reapplication allowed after two years; preference to first-time applicants.",
-  "u": "https://www.amphilsoc.org/grants/research",
+  "dt": "2026-27 cycle closed: applications were due Nov 16, 2026, extended to Nov 17 by a banner on the page; notification April 2027. The next deadline is not posted",
+  "a": "Several hundred dollars up to about $5,400",
+  "e": "Doctoral students doing field research and exploration (two letters, one from the advisor); postdocs, master's candidates and undergraduates are not eligible. Open to US citizens and residents; foreign applicants must be based at a US institution. Projects start May 2027 or later. Reapplication allowed after two years.",
+  "u": "https://www.amphilsoc.org/grants/lewis-and-clark-fund-exploration-and-field-research",
   "fields": [
    "eco",
    "field",
@@ -341,9 +336,9 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "postdoc eligibility and the amount are from secondary listings",
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-12-28",
+  "d": null
  },
  {
   "id": "arvo-foundation-travel-grants",
@@ -351,10 +346,10 @@
   "f": "Association for Research in Vision and Ophthalmology",
   "c": "Training & travel",
   "s": "watch",
-  "dt": "Tied to the ARVO annual meeting; next date not read",
-  "a": "38 named travel grants, supporting over 400 researchers a year",
-  "e": "Need an accepted abstract for the ARVO annual meeting. Trainees with an ARVO travel award or NRSA support may be ineligible for some programs. ARVO is the main vision-science meeting if the lab wants to present there.",
-  "u": "https://www.arvo.org/awards-grants/travel-grants",
+  "dt": "The 2027 round ran Oct 16 to Dec 4, 2026 (closed), as part of abstract submission. Recipients are notified by the first week of March. The next round is not posted",
+  "a": "Meeting registration plus a partial travel stipend (figure not stated)",
+  "e": "Need an accepted abstract for the ARVO annual meeting. For people in full-time training or who finished after June 2022; most previous ARVO travel grant winners are not eligible. The Barlow grant supports trainees working on visual system function in non-mammalian animals. ARVO is the main vision-science meeting if the lab wants to present there.",
+  "u": "https://www.arvo.org/awards-and-grants/travel-grants",
   "fields": [
    "vision",
    "color"
@@ -365,9 +360,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "dates and amounts not read",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -376,24 +370,23 @@
   "f": "British Ecological Society",
   "c": "Training & travel",
   "s": "watch",
-  "dt": "Rolling in earlier years; current rounds not confirmed",
-  "a": "Historically up to £300",
-  "e": "Ecologists attending training or conferences; the host organization was expected to add support.",
-  "u": "https://www.britishecologicalsociety.org/funding/training-travel-grants/",
+  "dt": "The page says round 1 opens Jan 12 and closes Jan 26, for events from late January to late May. It does not give the year",
+  "a": "Up to £500 for in-person events; up to £250 for virtual ones",
+  "e": "Students registered on a postgraduate research degree (PhD, DPhil or MPhil) attending specialist field training, workshops or conferences to present their work. Postdocs are not eligible. Eligible applications are chosen by lottery, and the grant is paid after the event.",
+  "u": "https://www.britishecologicalsociety.org/content/training-and-travel-grants/",
   "fields": [
    "eco",
    "evo",
    "behav"
   ],
   "stages": [
-   "gr",
-   "pd"
+   "gr"
   ],
   "us": false,
   "nom": false,
-  "unv": "the BES site blocked automated checks: confirm everything on the page",
+  "unv": "the page gives the Jan 12 to 26 round without a year: confirm it is 2027",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -432,10 +425,9 @@
   "f": "Burke Museum, University of Washington",
   "c": "Travel & small grant",
   "s": "watch",
-  "d": null,
-  "dt": "2027 cycle due Dec 15, 2026; the application link will be posted on the page",
-  "a": "not confirmed",
-  "e": "Graduate students and postdocs visiting Burke collections. Special weight to Pacific Northwest projects and to projects spanning more than one collection.",
+  "dt": "2027 cycle closed Dec 15, 2026; recipients notified by Jan 15, 2027. The next deadline is not posted",
+  "a": "Typically $500 to $2,000",
+  "e": "Graduate students and postdocs visiting Burke collections. Not available to researchers within daily commuting distance of the museum. Special weight to Pacific Northwest projects and to projects spanning more than one collection.",
   "u": "https://www.burkemuseum.org/collections-and-research/collections-study-grants",
   "fields": [
    "orni",
@@ -449,9 +441,9 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "amount not read",
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-12-28",
+  "d": null
  },
  {
   "id": "bwf-career-awards-scientific-interface",
@@ -531,7 +523,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-12-28"
  },
  {
   "id": "cornell-rose-postdoctoral-fellowship",
@@ -539,9 +531,9 @@
   "f": "Cornell Lab of Ornithology",
   "c": "Postdoc fellowship",
   "s": "watch",
-  "dt": "Annual competition, usually due about Sep 9. The fall 2025 round was paused; the Lab expected to resume in fall 2026, so check whether the 2026 round ran",
-  "a": "not confirmed",
-  "e": "Up to 24 months (two one-year appointments). The project must be closely tied to the Cornell Lab of Ornithology and the fellow is based mainly at the Lab.",
+  "dt": "Applications are due Sep 9 each year. The fall 2026 round ran after a pause in 2025; the Sep 9, 2026 deadline has passed",
+  "a": "Competitive salary, benefits and research funds (figure not stated)",
+  "e": "Up to 36 months (three one-year appointments). Independent research tied to the mission of the Cornell Lab of Ornithology, based at the Lab. You may apply in the final year of the PhD, which must be finished before the appointment starts.",
   "u": "https://www.birds.cornell.edu/home/rose-postdoctoral-fellowship-annual-competition/",
   "fields": [
    "orni",
@@ -555,9 +547,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "2026-27 round and dates not confirmed; the program was paused in 2025",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -581,7 +572,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28"
  },
  {
   "id": "esa-forrest-shreve-fund",
@@ -641,9 +632,9 @@
   "f": "The Field Museum",
   "c": "Postdoc fellowship",
   "s": "watch",
-  "dt": "Dates not found",
-  "a": "not confirmed",
-  "e": "Postdoctoral research positions at the Field Museum, which holds a large bird collection.",
+  "dt": "No deadline posted. The page says the Women in Science Postdoctoral Fellowship will be announced in winter or spring 2027",
+  "a": "not stated on the page",
+  "e": "PhD in a relevant field before the start date. Applicants must contact a Field Museum curator or eligible sponsor first and include their endorsement letter; each sponsor may endorse one applicant per cycle.",
   "u": "https://www.fieldmuseum.org/postdoctoral-fellowships",
   "fields": [
    "orni",
@@ -656,9 +647,9 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "listed in search results only: read the page for terms",
+  "unv": "the page gives no amount or deadline",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -666,10 +657,11 @@
   "n": "Field Museum Science Visiting Scholarships",
   "f": "The Field Museum",
   "c": "Travel & small grant",
-  "s": "watch",
-  "dt": "The page said applications would open in fall 2026; no deadline found",
-  "a": "not confirmed",
-  "e": "Visits of up to three months for collection-based research. Needs an endorsing Field Museum sponsor, so contact one first. The Field Museum also lists graduate fellowships, postdoctoral fellowships and Bass Senior Visiting Fellowships.",
+  "s": "open",
+  "d": "2026-12-30",
+  "dt": "2027 program (Call 7): application and sponsor's endorsement letter both due Dec 30, 2026. Visits take place in 2027",
+  "a": "Up to $2,500 for US applicants; up to $4,000 for international applicants",
+  "e": "US visitors need an affiliation with a recognized academic or research institution. International applicants can be master's or PhD students, postdocs, research scholars or professors; undergraduates are not eligible. Needs an endorsement letter from a Field Museum scientist, so contact one first. Priority to people who have not had this scholarship before.",
   "u": "https://www.fieldmuseum.org/science-visiting-scholarships",
   "fields": [
    "orni",
@@ -683,10 +675,8 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "from search results: confirm dates, amounts and eligibility",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "d": null
+  "checked": "2026-12-28"
  },
  {
   "id": "fulbright-us-student",
@@ -717,10 +707,11 @@
   "n": "HFSP Cross-Disciplinary Fellowship",
   "f": "Human Frontier Science Program Organization",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "dt": "Next call expected spring 2027 (same timeline as Long-Term Fellowships)",
-  "a": "3-year fellowship (amount not confirmed)",
-  "e": "For PhDs from non-biology fields (physics, chemistry, math, engineering, CS) who have not worked in life sciences and want to move into biology in a new country.",
+  "s": "open",
+  "d": "2027-05-11",
+  "dt": "2028 fellowships: portal opens Mar 10, 2027; letter of intent must be started by May 4 and submitted by May 11, 2027, 9:00 am ET; full proposals due Sep 21, 2027",
+  "a": "3 years (36 months): living allowance plus research and travel allowance",
+  "e": "PhD from a non-biological discipline (for example physics, chemistry, math, engineering or computer science), conferred no more than 3 years before the full proposal deadline. Any nationality, but you must change country and cannot work in the country of your nationality. Needs at least one lead-author research paper.",
   "u": "https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships",
   "fields": [
    "all"
@@ -730,20 +721,20 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Official hfsp.org page could not be fetched; details confirmed via host-institution notices",
+  "unv": "amounts are in an appendix that was not read",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-12-28"
  },
  {
   "id": "hfsp-long-term-fellowship",
   "n": "HFSP Long-Term Fellowship",
   "f": "Human Frontier Science Program Organization",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "dt": "Next call expected spring 2027 (2027 fellowships: LOI by May 2026, full proposal Sept 24, 2026)",
-  "a": "3-year fellowship (amount not confirmed)",
-  "e": "PhD in biology; aimed at researchers moving to a new country for frontier life-science research.",
+  "s": "open",
+  "d": "2027-05-11",
+  "dt": "2028 fellowships: portal opens Mar 10, 2027; letter of intent must be started by May 4 and submitted by May 11, 2027, 9:00 am ET; full proposals due Sep 21, 2027",
+  "a": "3 years (36 months): living allowance plus research and travel allowance",
+  "e": "PhD on a biological topic, conferred no more than 3 years before the full proposal deadline. Any nationality, but you must change country and cannot work in the country of your nationality. The project must differ clearly from your earlier work. Needs at least one lead-author research paper.",
   "u": "https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships",
   "fields": [
    "all"
@@ -753,10 +744,9 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "Official hfsp.org page could not be fetched; dates confirmed via host-institution notices",
+  "unv": "amounts are in an appendix that was not read",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-12-28"
  },
  {
   "id": "hhmi-gilliam-fellows",
@@ -786,8 +776,7 @@
   "f": "Howard Hughes Medical Institute",
   "c": "Postdoc fellowship",
   "s": "watch",
-  "d": null,
-  "dt": "Application opened Nov 3, 2026; due Dec 15, 2026, 5 PM ET",
+  "dt": "Applications are closed and the next competition opens in 2028, as a single competition combined with Freeman Hrabowski Scholars",
   "a": "Postdoc salary plus yearly expense funds for up to 2 years; faculty-phase support as Freeman Hrabowski Scholars (dollar amount not listed on page)",
   "e": "PhD/MD with no more than 7 years of postdoctoral experience as of Dec 15, 2026, in basic biological or biomedical science at an HHMI-eligible institution. Must plan to start a tenure-track job by May 1, 2030. Must be authorized to work in the US (no citizenship requirement).",
   "u": "https://www.hhmi.org/hgf-mpd",
@@ -800,7 +789,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28",
+  "d": null
  },
  {
   "id": "humboldt-research-fellowship",
@@ -1027,10 +1017,11 @@
   "n": "Newton International Fellowships",
   "f": "The Royal Society and British Academy",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "dt": "One guide lists Mar 11, 2027; an Oxford listing says March 2027 to be confirmed",
-  "a": "Up to GBP 280,000 over 2 years (one source)",
-  "e": "For early-career researchers from outside the UK to work at a UK institution (for example Bristol, Exeter or Cambridge for animal color and vision).",
+  "s": "open",
+  "d": "2027-03-10",
+  "dt": "2027 round opens Jan 13, 2027 and closes Mar 10, 2027; decisions by Aug 31, 2027",
+  "a": "Up to GBP 280,000 over two years",
+  "e": "Non-UK scientists based outside the UK without UK citizenship; any nationality. PhD by the closing date and no more than five years of postdoctoral experience. Needs a UK sponsor (one application per sponsor per round), for example Bristol, Exeter or Cambridge for animal color and vision.",
   "u": "https://royalsociety.org/grants/newton-international/",
   "fields": [
    "all"
@@ -1040,22 +1031,20 @@
   ],
   "us": false,
   "nom": false,
-  "unv": "dates and amount from secondary sources; the URL was not read",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "d": null
+  "checked": "2026-12-28"
  },
  {
   "id": "nih-f32-parent",
   "n": "NIH NRSA Individual Postdoctoral Fellowship (Parent F32)",
   "f": "National Institutes of Health",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "d": null,
-  "dt": "F-series standard dates Apr 8, Aug 8, Dec 8 (next Dec 8, 2026). Parent NOFO PA-25-423 expires May 2028.",
+  "s": "open",
+  "d": "2027-04-08",
+  "dt": "Next due date Apr 8, 2027 (new and resubmission), then Aug 8 and Dec 8, 2027. Parent NOFO PA-25-423 expires May 8, 2028.",
   "a": "NRSA stipend ($63,480-$77,076 in FY2026 by experience) plus allowance, up to 3 years",
   "e": "Postdocs; citizen, national or permanent resident by award. NCI stopped accepting F32s in Dec 2024; check that your target institute participates.",
-  "u": "https://grants.nih.gov/funding/explore-nih-opportunities/parent-announcements",
+  "u": "https://grants.nih.gov/grants/guide/pa-files/PA-25-423.html",
   "fields": [
    "vision"
   ],
@@ -1065,7 +1054,7 @@
   "us": true,
   "nom": false,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28"
  },
  {
   "id": "nih-k99-r00",
@@ -1088,7 +1077,7 @@
   "nom": false,
   "cd": true,
   "added": "2026-11-05",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28"
  },
  {
   "id": "nsf-bio-core",
@@ -1122,10 +1111,11 @@
   "n": "NSF Faculty Early Career Development Program (CAREER), Biological Sciences",
   "f": "U.S. National Science Foundation",
   "c": "Career award",
-  "s": "watch",
-  "dt": "Deadline is the fourth Wednesday in July each year (last was Jul 22, 2026); the 2027 date would be Jul 28 but is not yet confirmed on a current NSF page.",
+  "s": "open",
+  "d": "2027-07-28",
+  "dt": "Next deadline Jul 28, 2027 (fourth Wednesday in July each year), under solicitation NSF 22-586",
   "a": "BIO minimum $500,000 over 5 years",
-  "e": "Untenured assistant professors (or equivalent) at US institutions who integrate research and education. Eligibility is judged at the deadline. CAREER proposals in biology can go to BIO Core topics but follow the CAREER solicitation (NSF 22-586).",
+  "e": "Untenured assistant professors (or equivalent) with at least a 50% tenure-track position who integrate research and education. Eligibility is judged at the deadline. No previous CAREER award, no co-PIs, and at most three CAREER competitions. CAREER proposals in biology can go to BIO Core topics but follow the CAREER solicitation (NSF 22-586).",
   "u": "https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program",
   "fields": [
    "eco",
@@ -1141,10 +1131,8 @@
   "us": false,
   "nom": false,
   "cd": true,
-  "unv": "Could not load the NSF CAREER solicitation page itself; the July rule and BIO minimum come from NSF's May 2026 BIO virtual office hours slides (nsf-gov-resources.nsf.gov) and an NSF webinar page.",
   "added": "2026-11-05",
-  "checked": "2026-11-05",
-  "d": null
+  "checked": "2026-12-28"
  },
  {
   "id": "nsf-grfp",
@@ -1269,10 +1257,10 @@
   "f": "Princeton Office of the Dean for Research",
   "c": "Pilot / seed",
   "s": "watch",
-  "dt": "Not confirmed",
-  "a": "not confirmed",
-  "e": "Mostly faculty-facing funds (for example Sustainability of Our Planet and the Schmidt Transformative Technology Fund). Postdoc eligibility not confirmed.",
-  "u": "https://research.princeton.edu/",
+  "dt": "Schmidt Transformative Technology Fund: the AY2027 deadline was Nov 6, 2026 (passed). Sustainability of Our Planet: not currently accepting applications",
+  "a": "Schmidt fund: up to $500,000 per project. Sustainability of Our Planet: up to $150,000 per project, lasting up to three years",
+  "e": "Schmidt fund: tenured and tenure-track faculty, research scholars, senior research scholars and senior professional specialists. Sustainability of Our Planet: tenured and tenure-track faculty. Postdocs are not listed as eligible lead applicants, but both funds can pay for postdocs and graduate students. The office also runs equipment, software engineering, industry and startup programs.",
+  "u": "https://research.princeton.edu/resources/funding/dean-research-funding",
   "fields": [
    "eco"
   ],
@@ -1286,9 +1274,9 @@
    "t": "Ask the lab PI whether any fund fits",
    "u": ""
   },
-  "unv": "sub-pages were not opened: confirm eligibility and dates",
+  "unv": "the equipment, software engineering, industry and startup program pages were not opened: confirm their dates and eligibility",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -1383,10 +1371,10 @@
   "f": "Princeton High Meadows Environmental Institute",
   "c": "Postdoc fellowship",
   "s": "watch",
-  "dt": "The AY2026-27 deadline was Oct 31, 2025; if the pattern holds the AY2027-28 deadline was about Oct 31, 2026 and may have just passed",
-  "a": "$65,000 to $70,000 salary plus travel and research allowance",
-  "e": "Postdocs with under 5 years of research experience since the PhD. Applicants name one or two Princeton faculty sponsors before applying. One year, renewable. Good thematic fit for ecology and biodiversity; a sensory-biology project needs a clear environmental angle.",
-  "u": "https://environment.princeton.edu/",
+  "dt": "2027-28 call: applications received before Nov 2, 2026 get full consideration (passed). The next call is not posted",
+  "a": "Competitive salary based on experience (figure not stated), plus a travel and research allowance",
+  "e": "No more than two years of post-PhD research experience before the Sep 1, 2027 start. Current Princeton postdocs are not eligible. Applicants must contact at least one, preferably two, Princeton faculty mentors and provide their written commitment. Biodiversity and ecology are listed fields; fellows also contribute to undergraduate environmental studies. One year, renewable.",
+  "u": "https://environment.princeton.edu/about/employment/",
   "fields": [
    "eco",
    "cons"
@@ -1401,9 +1389,8 @@
    "t": "Needs a Princeton faculty sponsor",
    "u": ""
   },
-  "unv": "from an aggregator listing of the previous cycle: confirm the current call on the HMEI site",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -1436,14 +1423,15 @@
  },
  {
   "id": "princeton-odbi-postdoc",
-  "n": "Omenn-Darling Bioengineering Institute (ODBI) Postdoctoral Fellowship",
+  "n": "Omenn-Darling Bioengineering Institute (ODBI) Postdoctoral Fellowships",
   "f": "Princeton Omenn-Darling Bioengineering Institute",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "dt": "Cycle not confirmed (a posting found had a stale Jan 31, 2025 deadline)",
-  "a": "$70,000 salary plus conference travel allowance (aggregator)",
-  "e": "PhD within 2 years; direct application with a Princeton faculty mentor letter. A bioengineering program, so a stretch for feather structural color unless framed through biomimetic or photonic engineering with an ODBI co-mentor.",
-  "u": "https://odbi.princeton.edu/",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "Both fellowship programs are open; applications due Jan 31, 2027, 5 PM EST. ODBI² decisions expected by Apr 1, 2027",
+  "a": "Omenn-Darling Fellowship: expected salary $70,000 plus conference travel. ODBI² Innovators Fellowship: $80,000 initial salary, up to $10,000 a year for research, plus conference travel",
+  "e": "PhD in a related field (engineering, biology, physics, chemistry) and no more than two years of post-PhD experience before the start date. People already at Princeton may apply. The Omenn-Darling Fellowship needs one Princeton faculty mentor letter; ODBI² needs two ODBI faculty mentors who commit part of the funding. A bioengineering program, so a stretch for feather structural color unless framed through biomimetic or photonic engineering.",
+  "u": "https://bioengineering.princeton.edu/join/open",
   "fields": [
    "color",
    "optics"
@@ -1455,13 +1443,11 @@
   "nom": false,
   "pu": {
    "d": null,
-   "t": "Needs a Princeton faculty mentor letter",
+   "t": "Needs mentor letters from Princeton faculty (one for Omenn-Darling, two for ODBI²)",
    "u": ""
   },
-  "unv": "aggregator posting only; ODBI's site blocked automated checks",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "d": null
+  "checked": "2026-12-28"
  },
  {
   "id": "princeton-plas-summer-research",
@@ -1497,10 +1483,10 @@
   "f": "Princeton University",
   "c": "Postdoc fellowship",
   "s": "watch",
-  "dt": "Thirteen fellows were announced Oct 29, 2026; the next call and dates were not found",
-  "a": "not confirmed",
-  "e": "Princeton postdoctoral fellowship program; eligibility, fields and dates not read from the program page.",
-  "u": "https://www.princeton.edu/news/2026/10/29/thirteen-scholars-named-presidential-postdoctoral-research-fellows",
+  "dt": "The 2026 nomination deadline was Nov 13, 2026 (letters Nov 20), with selections announced from Dec 21, 2026. The next call for nominations is normally sent to faculty in early September",
+  "a": "Full salary for up to two years",
+  "e": "A Princeton faculty member (assistant, associate or full professor) must nominate the candidate and serve as sponsor. All fields. PhD must be complete by Sep 1 of the appointment year; appointments start Jul 1 to Sep 1. About twelve fellows a year, one year renewable for a second. Current Princeton postdocs may be nominated, but preference goes to people not already at Princeton.",
+  "u": "https://dof.princeton.edu/faculty-development-and-inclusion/talent-pathway-programs/presidential-postdoctoral-research-fellows",
   "fields": [
    "all"
   ],
@@ -1508,15 +1494,14 @@
    "pd"
   ],
   "us": false,
-  "nom": false,
+  "nom": true,
   "pu": {
    "d": null,
-   "t": "Check the Office of the Dean of the Faculty for the next call",
+   "t": "A Princeton faculty sponsor submits the nomination in the fall",
    "u": ""
   },
-  "unv": "seen only in a news item: confirm eligibility, dates and how to apply",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-28",
   "d": null
  },
  {
@@ -1634,7 +1619,7 @@
   "s": "open",
   "d": "2027-03-15",
   "dt": "Two cycles a year: Mar 15 (form opens Dec 15; decisions mid-May) and Oct 1 (form opens Jul 1). The Oct 1, 2026 cycle has passed",
-  "a": "$500 to $5,000 for graduate student members; $500 to $2,000 for undergraduate members; up to $1,000 for non-members. Designated funds: up to $2,500 for vision research and $5,000 for astronomy",
+  "a": "$500 to $5,000 for graduate students and $500 to $2,000 for undergraduates who are active members or have an advisor who is; up to $1,000 for others. Designated funds: up to $2,500 for vision research and $5,000 for astronomy",
   "e": "Undergraduate and graduate students (postdocs are not mentioned and appear excluded). A Sigma Xi membership raises the cap, and the vision-research fund fits this lab's students. Application is on an external portal.",
   "u": "https://www.sigmaxi.org/programs/grants-in-aid-of-research",
   "fields": [
@@ -1649,7 +1634,7 @@
   "nom": false,
   "unv": "the year of the Mar 15 deadline is inferred from the cycle",
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-12-28"
  },
  {
   "id": "simons-collaborations-ecology-evolution",
@@ -1885,10 +1870,11 @@
   "n": "Wilson Ornithological Society Research Grants",
   "f": "Wilson Ornithological Society",
   "c": "Research grant",
-  "s": "watch",
-  "dt": "2026 application period closed; check around the end of 2026 for the next window",
-  "a": "Fuertes: up to two awards of $5,000 a year. Stewart: up to four of $2,000. WOS Research Grants: budgets up to $3,000. Hall/Mayfield: one $2,000 (independent researchers only)",
-  "e": "Applicants should be current WOS members. Fuertes is open to all ornithologists, with graduate students and young professionals preferred; WOS Research Grants are limited to master's and undergraduate students; Hall/Mayfield is for researchers without institutional funds.",
+  "s": "open",
+  "d": "2027-02-01",
+  "dt": "2027 application period open; closes Feb 1, 2027, at midnight CST",
+  "a": "Fuertes: up to two awards of $4,000 a year. Stewart: up to four of $2,000. WOS Research Grants: budgets up to $3,000. Hall/Mayfield: one of up to $1,000 (independent researchers only)",
+  "e": "Membership is not required to apply, but winners must join WOS before receiving an award. Fuertes is open to all ornithologists, with graduate students and young professionals preferred. WOS Research Grants cover any area of ornithology, with two awards limited to master's students and two to undergraduates. Stewart prefers bird movement or economic ornithology. Hall/Mayfield is for non-professionals without institutional funds.",
   "u": "https://wilsonsociety.org/awards/research-grants/",
   "fields": [
    "orni",
@@ -1899,14 +1885,13 @@
    "color"
   ],
   "stages": [
+   "ug",
    "gr",
    "pd"
   ],
   "us": false,
   "nom": false,
-  "unv": "no 2027 date posted",
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "d": null
+  "checked": "2026-12-28"
  }
 ]

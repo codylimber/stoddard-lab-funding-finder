@@ -4,11 +4,11 @@
   "n": "AOS Kessel Fellowships",
   "f": "American Ornithological Society",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "d": null,
-  "dt": "Application currently closed; the 2026 cycle is complete. Next deadline not posted on the page",
-  "a": "$15,000 each for ornithological research; one $30,000 award for Arctic research",
-  "e": "Early-career researchers: PhD within ten years of the application, or postdocs and PhD students expecting a doctorate. AOS membership is required for citizens of listed countries, including the US and UK.",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "2027 cycle open since Dec 1, 2026; closes Jan 31, 2027, 11:59 PM ET",
+  "a": "$15,000 each for ornithological research; up to two $30,000 grants for Arctic research",
+  "e": "Early-career researchers: PhD within ten years of submission, or PhD students who will hold the doctorate in May 2027. Tenure-track faculty at PhD-granting institutions are not eligible. AOS membership is required for citizens of listed countries, including the US and UK. Apply for only one AOS research grant a year.",
   "u": "https://americanornithology.org/awards-grants/research-grants/kessel-fellowships/",
   "fields": [
    "orni",
@@ -25,19 +25,18 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "next deadline date not found on the page"
+  "checked": "2026-12-28"
  },
  {
   "id": "aos-student-postdoc-research-grants",
   "n": "AOS Student and Postdoctoral Research Grants",
   "f": "American Ornithological Society",
   "c": "Research grant",
-  "s": "watch",
-  "d": null,
-  "dt": "Application period closed; applicants hear by May 1. Exact deadline not found on the page",
-  "a": "Up to $4,000",
-  "e": "AOS member who is an undergraduate, master's or doctoral student, or a postdoc without access to funds from major granting agencies. One grant per year and two per lifetime. Single PDF of 8 pages or fewer through the AOS Member Portal. Named funds include Bleitz, Carnes, Ficken, Grinnell, Hesse, Mewaldt-King, Nice, Van Tyne and Wetmore.",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "Opened Dec 1, 2026; due Jan 31, 2027, 11:59 PM ET",
+  "a": "Students up to $4,000; postdocs up to $6,000",
+  "e": "AOS member (active for 2027) who is a full-time or recently graduated undergraduate, master's or doctoral student, or a postdoc without access to funds from major granting agencies. One grant per year and two per lifetime. Single PDF of 8 pages or fewer through the AOS Member Portal. Named funds include Bleitz, Carnes, Ficken, Grinnell, Hesse, Mewaldt-King, Nice, Van Tyne and Wetmore.",
   "u": "https://americanornithology.org/awards-grants/research-grants/student-research-grants/",
   "fields": [
    "orni",
@@ -55,8 +54,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "exact deadline not found on the page"
+  "checked": "2026-12-28"
  },
  {
   "id": "bou-small-research-grants",
@@ -147,9 +145,9 @@
   "n": "Animal Behavior Society Student Research Grants",
   "f": "Animal Behavior Society",
   "c": "Research grant",
-  "s": "open",
-  "d": "2026-12-15",
-  "dt": "2026-2027 cycle open; deadline Dec 15, 2026, 11:59 PM PST",
+  "s": "watch",
+  "d": null,
+  "dt": "2026-27 cycle closed Dec 15, 2026, 11:59 PM PST; the next deadline is not posted",
   "a": "$500 to $2,000, depending on the grant category",
   "e": "Graduate students who are active ABS members. Only one ABS research grant per lifetime. A diversity, equity and inclusion statement is required.",
   "u": "https://www.animalbehaviorsociety.org/web/awards-srg.php",
@@ -165,7 +163,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28"
  },
  {
   "id": "linnesys-systematics-research-fund",
@@ -200,24 +198,23 @@
   "c": "Training & travel",
   "s": "watch",
   "d": null,
-  "dt": "Rolling in earlier years; current rounds not confirmed",
-  "a": "Historically up to £300",
-  "e": "Ecologists attending training or conferences; the host organization was expected to add support.",
-  "u": "https://www.britishecologicalsociety.org/funding/training-travel-grants/",
+  "dt": "The page says round 1 opens Jan 12 and closes Jan 26, for events from late January to late May. It does not give the year",
+  "a": "Up to £500 for in-person events; up to £250 for virtual ones",
+  "e": "Students registered on a postgraduate research degree (PhD, DPhil or MPhil) attending specialist field training, workshops or conferences to present their work. Postdocs are not eligible. Eligible applications are chosen by lottery, and the grant is paid after the event.",
+  "u": "https://www.britishecologicalsociety.org/content/training-and-travel-grants/",
   "fields": [
    "eco",
    "evo",
    "behav"
   ],
   "stages": [
-   "gr",
-   "pd"
+   "gr"
   ],
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "the BES site blocked automated checks: confirm everything on the page"
+  "checked": "2026-12-28",
+  "unv": "the page gives the Jan 12 to 26 round without a year: confirm it is 2027"
  },
  {
   "id": "explorers-club-rolex-grant",

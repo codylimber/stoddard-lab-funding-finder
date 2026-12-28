@@ -6,9 +6,9 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Annual competition, usually due about Sep 9. The fall 2025 round was paused; the Lab expected to resume in fall 2026, so check whether the 2026 round ran",
-  "a": "not confirmed",
-  "e": "Up to 24 months (two one-year appointments). The project must be closely tied to the Cornell Lab of Ornithology and the fellow is based mainly at the Lab.",
+  "dt": "Applications are due Sep 9 each year. The fall 2026 round ran after a pause in 2025; the Sep 9, 2026 deadline has passed",
+  "a": "Competitive salary, benefits and research funds (figure not stated)",
+  "e": "Up to 36 months (three one-year appointments). Independent research tied to the mission of the Cornell Lab of Ornithology, based at the Lab. You may apply in the final year of the PhD, which must be finished before the appointment starts.",
   "u": "https://www.birds.cornell.edu/home/rose-postdoctoral-fellowship-annual-competition/",
   "fields": [
    "orni",
@@ -23,8 +23,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "2026-27 round and dates not confirmed; the program was paused in 2025"
+  "checked": "2026-12-28"
  },
  {
   "id": "bwf-career-awards-scientific-interface",
@@ -80,11 +79,11 @@
   "n": "Newton International Fellowships",
   "f": "The Royal Society and British Academy",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "d": null,
-  "dt": "One guide lists Mar 11, 2027; an Oxford listing says March 2027 to be confirmed",
-  "a": "Up to GBP 280,000 over 2 years (one source)",
-  "e": "For early-career researchers from outside the UK to work at a UK institution (for example Bristol, Exeter or Cambridge for animal color and vision).",
+  "s": "open",
+  "d": "2027-03-10",
+  "dt": "2027 round opens Jan 13, 2027 and closes Mar 10, 2027; decisions by Aug 31, 2027",
+  "a": "Up to GBP 280,000 over two years",
+  "e": "Non-UK scientists based outside the UK without UK citizenship; any nationality. PhD by the closing date and no more than five years of postdoctoral experience. Needs a UK sponsor (one application per sponsor per round), for example Bristol, Exeter or Cambridge for animal color and vision.",
   "u": "https://royalsociety.org/grants/newton-international/",
   "fields": [
    "all"
@@ -95,8 +94,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "dates and amount from secondary sources; the URL was not read"
+  "checked": "2026-12-28"
  },
  {
   "id": "schmidt-science-fellows",
@@ -206,12 +204,12 @@
   "n": "APS Lewis and Clark Fund for Exploration and Field Research",
   "f": "American Philosophical Society",
   "c": "Research grant",
-  "s": "open",
-  "d": "2026-11-16",
-  "dt": "Applications due Nov 16, 2026 and letters of support Nov 13, 2026; notification in April 2027",
-  "a": "Up to about $5,400 per award (third-party listing)",
-  "e": "Field research and exploration, with doctoral students the main applicants (two letters, one from the advisor). Projects start May 2027 or later. Reapplication allowed after two years; preference to first-time applicants.",
-  "u": "https://www.amphilsoc.org/grants/research",
+  "s": "watch",
+  "d": null,
+  "dt": "2026-27 cycle closed: applications were due Nov 16, 2026, extended to Nov 17 by a banner on the page; notification April 2027. The next deadline is not posted",
+  "a": "Several hundred dollars up to about $5,400",
+  "e": "Doctoral students doing field research and exploration (two letters, one from the advisor); postdocs, master's candidates and undergraduates are not eligible. Open to US citizens and residents; foreign applicants must be based at a US institution. Projects start May 2027 or later. Reapplication allowed after two years.",
+  "u": "https://www.amphilsoc.org/grants/lewis-and-clark-fund-exploration-and-field-research",
   "fields": [
    "eco",
    "field",
@@ -224,8 +222,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "postdoc eligibility and the amount are from secondary listings"
+  "checked": "2026-12-28"
  },
  {
   "id": "rufford-small-grants",
@@ -285,12 +282,12 @@
   "n": "AFO E. Alexander Bergstrom Memorial Research Award",
   "f": "Association of Field Ornithologists",
   "c": "Research grant",
-  "s": "watch",
-  "d": null,
-  "dt": "An aggregator expects a February 2027 deadline; the last firm date found was Feb 10, 2025",
-  "a": "Up to $1,000 (domestic) or $1,500 (Latin American applicants)",
-  "e": "The applicant or the supervisor must be an AFO member. Usually about five awards a year. AFO added a separate Skutch grant for Latin America in 2024, so the Latin American track may have moved.",
-  "u": "https://afonet.org/grants-awards/",
+  "s": "open",
+  "d": "2027-02-10",
+  "dt": "2027 round open; due Feb 10, 2027",
+  "a": "Up to $1,500 each; typically five grants a year",
+  "e": "Bachelor's or master's degree candidates, and individuals outside academia, based in the US or Canada (the fieldwork can be anywhere). PhD students and postdocs are not listed as eligible. The applicant or the research supervisor must be an AFO member. People with large government research grants, or whose supervisors have them, are not eligible. Researchers based in Latin America use the Skutch grants.",
+  "u": "https://afonet.org/grants-awards/bergstrom-grant/",
   "fields": [
    "orni",
    "eco",
@@ -300,14 +297,13 @@
    "color"
   ],
   "stages": [
-   "gr",
-   "pd"
+   "ug",
+   "gr"
   ],
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "2027 date is an estimate"
+  "checked": "2026-12-28"
  },
  {
   "id": "mcz-ernst-mayr-travel-grants",
@@ -417,10 +413,10 @@
   "c": "Training & travel",
   "s": "watch",
   "d": null,
-  "dt": "Tied to the ARVO annual meeting; next date not read",
-  "a": "38 named travel grants, supporting over 400 researchers a year",
-  "e": "Need an accepted abstract for the ARVO annual meeting. Trainees with an ARVO travel award or NRSA support may be ineligible for some programs. ARVO is the main vision-science meeting if the lab wants to present there.",
-  "u": "https://www.arvo.org/awards-grants/travel-grants",
+  "dt": "The 2027 round ran Oct 16 to Dec 4, 2026 (closed), as part of abstract submission. Recipients are notified by the first week of March. The next round is not posted",
+  "a": "Meeting registration plus a partial travel stipend (figure not stated)",
+  "e": "Need an accepted abstract for the ARVO annual meeting. For people in full-time training or who finished after June 2022; most previous ARVO travel grant winners are not eligible. The Barlow grant supports trainees working on visual system function in non-mammalian animals. ARVO is the main vision-science meeting if the lab wants to present there.",
+  "u": "https://www.arvo.org/awards-and-grants/travel-grants",
   "fields": [
    "vision",
    "color"
@@ -432,8 +428,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "dates and amounts not read"
+  "checked": "2026-12-28"
  },
  {
   "id": "ndseg-fellowship",
