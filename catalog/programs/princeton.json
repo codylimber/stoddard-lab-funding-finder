@@ -112,10 +112,10 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Thirteen fellows were announced Oct 29, 2026; the next call and dates were not found",
-  "a": "not confirmed",
-  "e": "Princeton postdoctoral fellowship program; eligibility, fields and dates not read from the program page.",
-  "u": "https://www.princeton.edu/news/2026/10/29/thirteen-scholars-named-presidential-postdoctoral-research-fellows",
+  "dt": "The 2026 nomination deadline was Nov 13, 2026 (letters Nov 20), with selections announced from Dec 21, 2026. The next call for nominations is normally sent to faculty in early September",
+  "a": "Full salary for up to two years",
+  "e": "A Princeton faculty member (assistant, associate or full professor) must nominate the candidate and serve as sponsor. All fields. PhD must be complete by Sep 1 of the appointment year; appointments start Jul 1 to Sep 1. About twelve fellows a year, one year renewable for a second. Current Princeton postdocs may be nominated, but preference goes to people not already at Princeton.",
+  "u": "https://dof.princeton.edu/faculty-development-and-inclusion/talent-pathway-programs/presidential-postdoctoral-research-fellows",
   "fields": [
    "all"
   ],
@@ -123,12 +123,11 @@
    "pd"
   ],
   "us": false,
-  "nom": false,
+  "nom": true,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "seen only in a news item: confirm eligibility, dates and how to apply",
+  "checked": "2026-12-28",
   "pu": {
-   "t": "Check the Office of the Dean of the Faculty for the next call",
+   "t": "A Princeton faculty sponsor submits the nomination in the fall",
    "u": ""
   }
  },
@@ -169,10 +168,10 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "The AY2026-27 deadline was Oct 31, 2025; if the pattern holds the AY2027-28 deadline was about Oct 31, 2026 and may have just passed",
-  "a": "$65,000 to $70,000 salary plus travel and research allowance",
-  "e": "Postdocs with under 5 years of research experience since the PhD. Applicants name one or two Princeton faculty sponsors before applying. One year, renewable. Good thematic fit for ecology and biodiversity; a sensory-biology project needs a clear environmental angle.",
-  "u": "https://environment.princeton.edu/",
+  "dt": "2027-28 call: applications received before Nov 2, 2026 get full consideration (passed). The next call is not posted",
+  "a": "Competitive salary based on experience (figure not stated), plus a travel and research allowance",
+  "e": "No more than two years of post-PhD research experience before the Sep 1, 2027 start. Current Princeton postdocs are not eligible. Applicants must contact at least one, preferably two, Princeton faculty mentors and provide their written commitment. Biodiversity and ecology are listed fields; fellows also contribute to undergraduate environmental studies. One year, renewable.",
+  "u": "https://environment.princeton.edu/about/employment/",
   "fields": [
    "eco",
    "cons"
@@ -183,8 +182,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "from an aggregator listing of the previous cycle: confirm the current call on the HMEI site",
+  "checked": "2026-12-28",
   "pu": {
    "t": "Needs a Princeton faculty sponsor",
    "u": ""
@@ -192,15 +190,15 @@
  },
  {
   "id": "princeton-odbi-postdoc",
-  "n": "Omenn-Darling Bioengineering Institute (ODBI) Postdoctoral Fellowship",
+  "n": "Omenn-Darling Bioengineering Institute (ODBI) Postdoctoral Fellowships",
   "f": "Princeton Omenn-Darling Bioengineering Institute",
   "c": "Postdoc fellowship",
-  "s": "watch",
-  "d": null,
-  "dt": "Cycle not confirmed (a posting found had a stale Jan 31, 2025 deadline)",
-  "a": "$70,000 salary plus conference travel allowance (aggregator)",
-  "e": "PhD within 2 years; direct application with a Princeton faculty mentor letter. A bioengineering program, so a stretch for feather structural color unless framed through biomimetic or photonic engineering with an ODBI co-mentor.",
-  "u": "https://odbi.princeton.edu/",
+  "s": "open",
+  "d": "2027-01-31",
+  "dt": "Both fellowship programs are open; applications due Jan 31, 2027, 5 PM EST. ODBI² decisions expected by Apr 1, 2027",
+  "a": "Omenn-Darling Fellowship: expected salary $70,000 plus conference travel. ODBI² Innovators Fellowship: $80,000 initial salary, up to $10,000 a year for research, plus conference travel",
+  "e": "PhD in a related field (engineering, biology, physics, chemistry) and no more than two years of post-PhD experience before the start date. People already at Princeton may apply. The Omenn-Darling Fellowship needs one Princeton faculty mentor letter; ODBI² needs two ODBI faculty mentors who commit part of the funding. A bioengineering program, so a stretch for feather structural color unless framed through biomimetic or photonic engineering.",
+  "u": "https://bioengineering.princeton.edu/join/open",
   "fields": [
    "color",
    "optics"
@@ -211,10 +209,9 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "aggregator posting only; ODBI's site blocked automated checks",
+  "checked": "2026-12-28",
   "pu": {
-   "t": "Needs a Princeton faculty mentor letter",
+   "t": "Needs mentor letters from Princeton faculty (one for Omenn-Darling, two for ODBI²)",
    "u": ""
   }
  },
@@ -225,10 +222,10 @@
   "c": "Pilot / seed",
   "s": "watch",
   "d": null,
-  "dt": "Not confirmed",
-  "a": "not confirmed",
-  "e": "Mostly faculty-facing funds (for example Sustainability of Our Planet and the Schmidt Transformative Technology Fund). Postdoc eligibility not confirmed.",
-  "u": "https://research.princeton.edu/",
+  "dt": "Schmidt Transformative Technology Fund: the AY2027 deadline was Nov 6, 2026 (passed). Sustainability of Our Planet: not currently accepting applications",
+  "a": "Schmidt fund: up to $500,000 per project. Sustainability of Our Planet: up to $150,000 per project, lasting up to three years",
+  "e": "Schmidt fund: tenured and tenure-track faculty, research scholars, senior research scholars and senior professional specialists. Sustainability of Our Planet: tenured and tenure-track faculty. Postdocs are not listed as eligible lead applicants, but both funds can pay for postdocs and graduate students. The office also runs equipment, software engineering, industry and startup programs.",
+  "u": "https://research.princeton.edu/resources/funding/dean-research-funding",
   "fields": [
    "eco"
   ],
@@ -238,8 +235,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "sub-pages were not opened: confirm eligibility and dates",
+  "checked": "2026-12-28",
+  "unv": "the equipment, software engineering, industry and startup program pages were not opened: confirm their dates and eligibility",
   "pu": {
    "t": "Ask the lab PI whether any fund fits",
    "u": ""

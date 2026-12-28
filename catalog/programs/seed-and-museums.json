@@ -25,7 +25,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09"
+  "checked": "2026-12-28"
  },
  {
   "id": "sigma-xi-grants-in-aid",
@@ -35,7 +35,7 @@
   "s": "open",
   "d": "2027-03-15",
   "dt": "Two cycles a year: Mar 15 (form opens Dec 15; decisions mid-May) and Oct 1 (form opens Jul 1). The Oct 1, 2026 cycle has passed",
-  "a": "$500 to $5,000 for graduate student members; $500 to $2,000 for undergraduate members; up to $1,000 for non-members. Designated funds: up to $2,500 for vision research and $5,000 for astronomy",
+  "a": "$500 to $5,000 for graduate students and $500 to $2,000 for undergraduates who are active members or have an advisor who is; up to $1,000 for others. Designated funds: up to $2,500 for vision research and $5,000 for astronomy",
   "e": "Undergraduate and graduate students (postdocs are not mentioned and appear excluded). A Sigma Xi membership raises the cap, and the vision-research fund fits this lab's students. Application is on an external portal.",
   "u": "https://www.sigmaxi.org/programs/grants-in-aid-of-research",
   "fields": [
@@ -49,7 +49,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
+  "checked": "2026-12-28",
   "unv": "the year of the Mar 15 deadline is inferred from the cycle"
  },
  {
@@ -57,11 +57,11 @@
   "n": "Wilson Ornithological Society Research Grants",
   "f": "Wilson Ornithological Society",
   "c": "Research grant",
-  "s": "watch",
-  "d": null,
-  "dt": "2026 application period closed; check around the end of 2026 for the next window",
-  "a": "Fuertes: up to two awards of $5,000 a year. Stewart: up to four of $2,000. WOS Research Grants: budgets up to $3,000. Hall/Mayfield: one $2,000 (independent researchers only)",
-  "e": "Applicants should be current WOS members. Fuertes is open to all ornithologists, with graduate students and young professionals preferred; WOS Research Grants are limited to master's and undergraduate students; Hall/Mayfield is for researchers without institutional funds.",
+  "s": "open",
+  "d": "2027-02-01",
+  "dt": "2027 application period open; closes Feb 1, 2027, at midnight CST",
+  "a": "Fuertes: up to two awards of $4,000 a year. Stewart: up to four of $2,000. WOS Research Grants: budgets up to $3,000. Hall/Mayfield: one of up to $1,000 (independent researchers only)",
+  "e": "Membership is not required to apply, but winners must join WOS before receiving an award. Fuertes is open to all ornithologists, with graduate students and young professionals preferred. WOS Research Grants cover any area of ornithology, with two awards limited to master's students and two to undergraduates. Stewart prefers bird movement or economic ornithology. Hall/Mayfield is for non-professionals without institutional funds.",
   "u": "https://wilsonsociety.org/awards/research-grants/",
   "fields": [
    "orni",
@@ -72,14 +72,14 @@
    "color"
   ],
   "stages": [
+   "ug",
    "gr",
    "pd"
   ],
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "no 2027 date posted"
+  "checked": "2026-12-28"
  },
  {
   "id": "aos-bridge-completion-grants",
@@ -140,12 +140,12 @@
   "n": "Animal Behavior Society Developing Nations Research Grant",
   "f": "Animal Behavior Society",
   "c": "Research grant",
-  "s": "open",
-  "d": "2026-12-15",
-  "dt": "Same online application and deadline as the student research grants: Dec 15, 2026, 11:59 PM PST",
+  "s": "watch",
+  "d": null,
+  "dt": "2026-27 cycle closed Dec 15, 2026, 11:59 PM PST; the next deadline is not posted",
   "a": "$500 to $2,000 (range stated for all ABS research grants)",
-  "e": "Students and other researchers based in developing nations. Relevant only to collaborators from those countries.",
-  "u": "https://www.animalbehaviorsociety.org/web/awards-srg.php",
+  "e": "Applicants must live in and do research in a developing country (World Bank classification, excluding high-income economies). Open to ABS student members and to more established researchers. Relevant only to collaborators from those countries.",
+  "u": "https://www.animalbehaviorsociety.org/web/awards-developing.php",
   "fields": [
    "behav",
    "eco"
@@ -157,8 +157,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-30",
-  "unv": "facts read from the ABS student grants page; the dedicated Developing Nations page (awards-developing.php) did not load"
+  "checked": "2026-12-28"
  },
  {
   "id": "msca-postdoctoral-fellowships",
@@ -188,11 +187,11 @@
   "n": "AMNH Frank M. Chapman Memorial Fund: Research Grants",
   "f": "American Museum of Natural History",
   "c": "Research grant",
-  "s": "open",
-  "d": "2026-11-30",
-  "dt": "Submission deadline Nov 30, 2026; awards announced by Apr 2, 2027. One competition a year",
+  "s": "watch",
+  "d": null,
+  "dt": "The last deadline was Nov 30, 2026; awards announced by Apr 2, 2027. One competition a year; the next deadline is not posted",
   "a": "$1,000 to $3,500 (typical range)",
-  "e": "Graduate students, for research focused on the evolutionary biology of birds, especially specimen-based and expedition work. Salaries and stipends are not funded. Recent success rates about 20 to 30 percent. Birds go to Chapman, not the general Collection Study Grants.",
+  "e": "Graduate students, for research focused on the evolutionary biology of birds, especially specimen-based and expedition work. Salaries and stipends are not funded. Recent success rates about 20 to 30 percent. The same page also offers separate Collection Study Grants of up to $2,000 for avian systematists visiting the AMNH bird collection (graduate students a priority), with deadlines of Jan 15 and Jul 15 (no year given).",
   "u": "https://www.amnh.org/research/vertebrate-zoology/ornithology/grants",
   "fields": [
    "orni",
@@ -208,7 +207,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-30"
+  "checked": "2026-12-28"
  },
  {
   "id": "amnh-chapman-postdoc-fellowship",
@@ -296,11 +295,11 @@
   "n": "Field Museum Science Visiting Scholarships",
   "f": "The Field Museum",
   "c": "Travel & small grant",
-  "s": "watch",
-  "d": null,
-  "dt": "The page said applications would open in fall 2026; no deadline found",
-  "a": "not confirmed",
-  "e": "Visits of up to three months for collection-based research. Needs an endorsing Field Museum sponsor, so contact one first. The Field Museum also lists graduate fellowships, postdoctoral fellowships and Bass Senior Visiting Fellowships.",
+  "s": "open",
+  "d": "2026-12-30",
+  "dt": "2027 program (Call 7): application and sponsor's endorsement letter both due Dec 30, 2026. Visits take place in 2027",
+  "a": "Up to $2,500 for US applicants; up to $4,000 for international applicants",
+  "e": "US visitors need an affiliation with a recognized academic or research institution. International applicants can be master's or PhD students, postdocs, research scholars or professors; undergraduates are not eligible. Needs an endorsement letter from a Field Museum scientist, so contact one first. Priority to people who have not had this scholarship before.",
   "u": "https://www.fieldmuseum.org/science-visiting-scholarships",
   "fields": [
    "orni",
@@ -315,8 +314,7 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "from search results: confirm dates, amounts and eligibility"
+  "checked": "2026-12-28"
  },
  {
   "id": "field-museum-postdoctoral-fellowships",
@@ -325,9 +323,9 @@
   "c": "Postdoc fellowship",
   "s": "watch",
   "d": null,
-  "dt": "Dates not found",
-  "a": "not confirmed",
-  "e": "Postdoctoral research positions at the Field Museum, which holds a large bird collection.",
+  "dt": "No deadline posted. The page says the Women in Science Postdoctoral Fellowship will be announced in winter or spring 2027",
+  "a": "not stated on the page",
+  "e": "PhD in a relevant field before the start date. Applicants must contact a Field Museum curator or eligible sponsor first and include their endorsement letter; each sponsor may endorse one applicant per cycle.",
   "u": "https://www.fieldmuseum.org/postdoctoral-fellowships",
   "fields": [
    "orni",
@@ -341,8 +339,8 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "listed in search results only: read the page for terms"
+  "checked": "2026-12-28",
+  "unv": "the page gives no amount or deadline"
  },
  {
   "id": "carnegie-livezey-collection-study-grants",
@@ -375,11 +373,11 @@
   "n": "Burke Museum Collections Study Grants",
   "f": "Burke Museum, University of Washington",
   "c": "Travel & small grant",
-  "s": "open",
-  "d": "2026-12-15",
-  "dt": "2027 cycle due Dec 15, 2026; the application link will be posted on the page",
-  "a": "not confirmed",
-  "e": "Graduate students and postdocs visiting Burke collections. Special weight to Pacific Northwest projects and to projects spanning more than one collection.",
+  "s": "watch",
+  "d": null,
+  "dt": "2027 cycle closed Dec 15, 2026; recipients notified by Jan 15, 2027. The next deadline is not posted",
+  "a": "Typically $500 to $2,000",
+  "e": "Graduate students and postdocs visiting Burke collections. Not available to researchers within daily commuting distance of the museum. Special weight to Pacific Northwest projects and to projects spanning more than one collection.",
   "u": "https://www.burkemuseum.org/collections-and-research/collections-study-grants",
   "fields": [
    "orni",
@@ -394,7 +392,6 @@
   "us": false,
   "nom": false,
   "added": "2026-11-09",
-  "checked": "2026-11-09",
-  "unv": "amount not read"
+  "checked": "2026-12-28"
  }
 ]
